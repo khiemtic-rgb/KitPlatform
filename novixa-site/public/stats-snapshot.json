@@ -1,81 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-28T07:53:58.077Z",
+  "generatedAt": "2026-11-28T20:09:05.059Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 116,
-    "todayPageViews": 112,
-    "todayRequests": 245,
-    "last24hVisitors": 333,
-    "last24hPageViews": 514,
-    "last24hRequests": 1047
+    "todayVisitors": 0,
+    "todayPageViews": 0,
+    "todayRequests": 0,
+    "last24hVisitors": 227,
+    "last24hPageViews": 238,
+    "last24hRequests": 543
   },
   "hourly": [
-    {
-      "time": "2026-11-27T08:00:00Z",
-      "visitors": 11,
-      "requests": 15
-    },
-    {
-      "time": "2026-11-27T09:00:00Z",
-      "visitors": 15,
-      "requests": 17
-    },
-    {
-      "time": "2026-11-27T10:00:00Z",
-      "visitors": 10,
-      "requests": 186
-    },
-    {
-      "time": "2026-11-27T11:00:00Z",
-      "visitors": 5,
-      "requests": 5
-    },
-    {
-      "time": "2026-11-27T12:00:00Z",
-      "visitors": 7,
-      "requests": 13
-    },
-    {
-      "time": "2026-11-27T13:00:00Z",
-      "visitors": 20,
-      "requests": 94
-    },
-    {
-      "time": "2026-11-27T14:00:00Z",
-      "visitors": 29,
-      "requests": 47
-    },
-    {
-      "time": "2026-11-27T15:00:00Z",
-      "visitors": 13,
-      "requests": 97
-    },
-    {
-      "time": "2026-11-27T16:00:00Z",
-      "visitors": 80,
-      "requests": 136
-    },
-    {
-      "time": "2026-11-27T17:00:00Z",
-      "visitors": 8,
-      "requests": 14
-    },
-    {
-      "time": "2026-11-27T18:00:00Z",
-      "visitors": 10,
-      "requests": 31
-    },
-    {
-      "time": "2026-11-27T19:00:00Z",
-      "visitors": 7,
-      "requests": 7
-    },
-    {
-      "time": "2026-11-27T20:00:00Z",
-      "visitors": 11,
-      "requests": 36
-    },
     {
       "time": "2026-11-27T21:00:00Z",
       "visitors": 8,
@@ -130,15 +65,74 @@
       "time": "2026-11-28T07:00:00Z",
       "visitors": 28,
       "requests": 32
+    },
+    {
+      "time": "2026-11-28T08:00:00Z",
+      "visitors": 13,
+      "requests": 17
+    },
+    {
+      "time": "2026-11-28T09:00:00Z",
+      "visitors": 8,
+      "requests": 12
+    },
+    {
+      "time": "2026-11-28T10:00:00Z",
+      "visitors": 10,
+      "requests": 22
+    },
+    {
+      "time": "2026-11-28T11:00:00Z",
+      "visitors": 7,
+      "requests": 30
+    },
+    {
+      "time": "2026-11-28T12:00:00Z",
+      "visitors": 21,
+      "requests": 30
+    },
+    {
+      "time": "2026-11-28T13:00:00Z",
+      "visitors": 10,
+      "requests": 15
+    },
+    {
+      "time": "2026-11-28T14:00:00Z",
+      "visitors": 2,
+      "requests": 4
+    },
+    {
+      "time": "2026-11-28T15:00:00Z",
+      "visitors": 12,
+      "requests": 39
+    },
+    {
+      "time": "2026-11-28T16:00:00Z",
+      "visitors": 4,
+      "requests": 4
+    },
+    {
+      "time": "2026-11-28T17:00:00Z",
+      "visitors": 2,
+      "requests": 4
+    },
+    {
+      "time": "2026-11-28T18:00:00Z",
+      "visitors": 6,
+      "requests": 8
+    },
+    {
+      "time": "2026-11-28T19:00:00Z",
+      "visitors": 8,
+      "requests": 8
+    },
+    {
+      "time": "2026-11-28T20:00:00Z",
+      "visitors": 1,
+      "requests": 1
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-22",
-      "visitors": 301,
-      "pageViews": 997,
-      "requests": 33733
-    },
     {
       "date": "2026-11-23",
       "visitors": 225,
@@ -171,62 +165,34 @@
     },
     {
       "date": "2026-11-28",
-      "visitors": 116,
-      "pageViews": 112,
-      "requests": 245
+      "visitors": 204,
+      "pageViews": 189,
+      "requests": 438
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 138
+      "views": 130
     },
     {
       "path": "/vi/",
-      "views": 56
+      "views": 53
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 39
+      "views": 45
     },
     {
       "path": "/robots.txt",
       "views": 17
     },
     {
-      "path": "/vi/nguoi-dan/",
-      "views": 15
-    },
-    {
-      "path": "/vi/lien-he/",
-      "views": 13
-    },
-    {
       "path": "//shop/wp-includes/wlwmanifest.xml",
       "views": 12
     },
     {
-      "path": "/blog/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/images/images/images/cache.php",
-      "views": 10
-    },
-    {
-      "path": "/wp-content/plugins/plugins/cache.php",
-      "views": 10
-    },
-    {
-      "path": "/cgi-bin/cgi-bin/cgi-bin/cgi-bin/cache.php",
-      "views": 10
-    },
-    {
-      "path": "/images/images/images/images/images/cache.php",
-      "views": 10
-    },
-    {
-      "path": "/images/images/images/images/cache.php",
+      "path": "/old/wp-includes/js/json2.js",
       "views": 10
     },
     {
@@ -234,8 +200,36 @@
       "views": 10
     },
     {
+      "path": "/blog/wp-includes/js/json2.js",
+      "views": 10
+    },
+    {
       "path": "/wp-includes/js/json2.js",
       "views": 10
+    },
+    {
+      "path": "/test/wp-includes/js/json2.js",
+      "views": 10
+    },
+    {
+      "path": "/wp/wp-includes/js/json2.js",
+      "views": 10
+    },
+    {
+      "path": "/wordpress/wp-includes/js/json2.js",
+      "views": 9
+    },
+    {
+      "path": "/wp-json/gravitysmtp/v1/tests/mock-data",
+      "views": 7
+    },
+    {
+      "path": "/vi/lien-he/",
+      "views": 7
+    },
+    {
+      "path": "/vi/nguoi-dan/",
+      "views": 6
     }
   ]
 }
