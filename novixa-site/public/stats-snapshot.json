@@ -1,71 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-28T20:09:05.059Z",
+  "generatedAt": "2026-11-29T07:32:23.992Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 0,
-    "todayPageViews": 0,
-    "todayRequests": 0,
-    "last24hVisitors": 227,
-    "last24hPageViews": 238,
-    "last24hRequests": 543
+    "todayVisitors": 48,
+    "todayPageViews": 17,
+    "todayRequests": 76,
+    "last24hVisitors": 153,
+    "last24hPageViews": 101,
+    "last24hRequests": 298
   },
   "hourly": [
-    {
-      "time": "2026-11-27T21:00:00Z",
-      "visitors": 8,
-      "requests": 11
-    },
-    {
-      "time": "2026-11-27T22:00:00Z",
-      "visitors": 10,
-      "requests": 49
-    },
-    {
-      "time": "2026-11-27T23:00:00Z",
-      "visitors": 9,
-      "requests": 44
-    },
-    {
-      "time": "2026-11-28T00:00:00Z",
-      "visitors": 19,
-      "requests": 23
-    },
-    {
-      "time": "2026-11-28T01:00:00Z",
-      "visitors": 13,
-      "requests": 18
-    },
-    {
-      "time": "2026-11-28T02:00:00Z",
-      "visitors": 6,
-      "requests": 26
-    },
-    {
-      "time": "2026-11-28T03:00:00Z",
-      "visitors": 16,
-      "requests": 20
-    },
-    {
-      "time": "2026-11-28T04:00:00Z",
-      "visitors": 16,
-      "requests": 80
-    },
-    {
-      "time": "2026-11-28T05:00:00Z",
-      "visitors": 10,
-      "requests": 37
-    },
-    {
-      "time": "2026-11-28T06:00:00Z",
-      "visitors": 8,
-      "requests": 9
-    },
-    {
-      "time": "2026-11-28T07:00:00Z",
-      "visitors": 28,
-      "requests": 32
-    },
     {
       "time": "2026-11-28T08:00:00Z",
       "visitors": 13,
@@ -128,8 +73,63 @@
     },
     {
       "time": "2026-11-28T20:00:00Z",
-      "visitors": 1,
-      "requests": 1
+      "visitors": 10,
+      "requests": 14
+    },
+    {
+      "time": "2026-11-28T21:00:00Z",
+      "visitors": 2,
+      "requests": 2
+    },
+    {
+      "time": "2026-11-28T22:00:00Z",
+      "visitors": 4,
+      "requests": 6
+    },
+    {
+      "time": "2026-11-28T23:00:00Z",
+      "visitors": 4,
+      "requests": 7
+    },
+    {
+      "time": "2026-11-29T00:00:00Z",
+      "visitors": 6,
+      "requests": 9
+    },
+    {
+      "time": "2026-11-29T01:00:00Z",
+      "visitors": 6,
+      "requests": 11
+    },
+    {
+      "time": "2026-11-29T02:00:00Z",
+      "visitors": 3,
+      "requests": 5
+    },
+    {
+      "time": "2026-11-29T03:00:00Z",
+      "visitors": 9,
+      "requests": 16
+    },
+    {
+      "time": "2026-11-29T04:00:00Z",
+      "visitors": 7,
+      "requests": 7
+    },
+    {
+      "time": "2026-11-29T05:00:00Z",
+      "visitors": 8,
+      "requests": 12
+    },
+    {
+      "time": "2026-11-29T06:00:00Z",
+      "visitors": 7,
+      "requests": 9
+    },
+    {
+      "time": "2026-11-29T07:00:00Z",
+      "visitors": 3,
+      "requests": 7
     }
   ],
   "daily": [
@@ -165,71 +165,77 @@
     },
     {
       "date": "2026-11-28",
-      "visitors": 204,
-      "pageViews": 189,
-      "requests": 438
+      "visitors": 218,
+      "pageViews": 196,
+      "requests": 467
+    },
+    {
+      "date": "2026-11-29",
+      "visitors": 48,
+      "pageViews": 17,
+      "requests": 76
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 130
+      "views": 113
     },
     {
       "path": "/vi/",
-      "views": 53
+      "views": 50
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 45
+      "views": 38
     },
     {
       "path": "/robots.txt",
-      "views": 17
-    },
-    {
-      "path": "//shop/wp-includes/wlwmanifest.xml",
-      "views": 12
-    },
-    {
-      "path": "/old/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/new/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/blog/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/test/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/wp/wp-includes/js/json2.js",
-      "views": 10
-    },
-    {
-      "path": "/wordpress/wp-includes/js/json2.js",
-      "views": 9
+      "views": 16
     },
     {
       "path": "/wp-json/gravitysmtp/v1/tests/mock-data",
       "views": 7
     },
     {
-      "path": "/vi/lien-he/",
-      "views": 7
+      "path": "/wp-login.php",
+      "views": 4
     },
     {
-      "path": "/vi/nguoi-dan/",
-      "views": 6
+      "path": "/index.php",
+      "views": 3
+    },
+    {
+      "path": "/license.txt",
+      "views": 3
+    },
+    {
+      "path": "/images/tin-tuc/quy-tac-fefo-va-cai-gia-cua-vai-hop-thuoc-het-han-nam-goc-khuat.png",
+      "views": 3
+    },
+    {
+      "path": "/vi/kien-thuc/",
+      "views": 2
+    },
+    {
+      "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "views": 2
+    },
+    {
+      "path": "/images/logo.png",
+      "views": 2
+    },
+    {
+      "path": "/_astro/BaseLayout.CFBNtn_V.css",
+      "views": 2
+    },
+    {
+      "path": "/favicon.svg",
+      "views": 2
+    },
+    {
+      "path": "/sitemap-0.xml",
+      "views": 2
     }
   ]
 }
