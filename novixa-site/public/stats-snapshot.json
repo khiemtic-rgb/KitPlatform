@@ -1,76 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-11-29T20:35:17.407Z",
+  "generatedAt": "2026-11-30T08:29:32.185Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 0,
-    "todayPageViews": 0,
-    "todayRequests": 0,
-    "last24hVisitors": 151,
-    "last24hPageViews": 372,
-    "last24hRequests": 551
+    "todayVisitors": 122,
+    "todayPageViews": 369,
+    "todayRequests": 1130,
+    "last24hVisitors": 234,
+    "last24hPageViews": 754,
+    "last24hRequests": 1693
   },
   "hourly": [
-    {
-      "time": "2026-11-28T21:00:00Z",
-      "visitors": 2,
-      "requests": 2
-    },
-    {
-      "time": "2026-11-28T22:00:00Z",
-      "visitors": 4,
-      "requests": 6
-    },
-    {
-      "time": "2026-11-28T23:00:00Z",
-      "visitors": 4,
-      "requests": 7
-    },
-    {
-      "time": "2026-11-29T00:00:00Z",
-      "visitors": 6,
-      "requests": 9
-    },
-    {
-      "time": "2026-11-29T01:00:00Z",
-      "visitors": 6,
-      "requests": 11
-    },
-    {
-      "time": "2026-11-29T02:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
-    {
-      "time": "2026-11-29T03:00:00Z",
-      "visitors": 9,
-      "requests": 16
-    },
-    {
-      "time": "2026-11-29T04:00:00Z",
-      "visitors": 7,
-      "requests": 7
-    },
-    {
-      "time": "2026-11-29T05:00:00Z",
-      "visitors": 8,
-      "requests": 12
-    },
-    {
-      "time": "2026-11-29T06:00:00Z",
-      "visitors": 7,
-      "requests": 9
-    },
-    {
-      "time": "2026-11-29T07:00:00Z",
-      "visitors": 4,
-      "requests": 8
-    },
-    {
-      "time": "2026-11-29T08:00:00Z",
-      "visitors": 16,
-      "requests": 20
-    },
     {
       "time": "2026-11-29T09:00:00Z",
       "visitors": 6,
@@ -128,8 +68,68 @@
     },
     {
       "time": "2026-11-29T20:00:00Z",
+      "visitors": 15,
+      "requests": 26
+    },
+    {
+      "time": "2026-11-29T21:00:00Z",
+      "visitors": 10,
+      "requests": 15
+    },
+    {
+      "time": "2026-11-29T22:00:00Z",
+      "visitors": 6,
+      "requests": 12
+    },
+    {
+      "time": "2026-11-29T23:00:00Z",
+      "visitors": 7,
+      "requests": 81
+    },
+    {
+      "time": "2026-11-30T00:00:00Z",
+      "visitors": 40,
+      "requests": 76
+    },
+    {
+      "time": "2026-11-30T01:00:00Z",
+      "visitors": 14,
+      "requests": 21
+    },
+    {
+      "time": "2026-11-30T02:00:00Z",
+      "visitors": 25,
+      "requests": 30
+    },
+    {
+      "time": "2026-11-30T03:00:00Z",
+      "visitors": 9,
+      "requests": 17
+    },
+    {
+      "time": "2026-11-30T04:00:00Z",
       "visitors": 5,
-      "requests": 10
+      "requests": 5
+    },
+    {
+      "time": "2026-11-30T05:00:00Z",
+      "visitors": 11,
+      "requests": 331
+    },
+    {
+      "time": "2026-11-30T06:00:00Z",
+      "visitors": 5,
+      "requests": 8
+    },
+    {
+      "time": "2026-11-30T07:00:00Z",
+      "visitors": 7,
+      "requests": 329
+    },
+    {
+      "time": "2026-11-30T08:00:00Z",
+      "visitors": 6,
+      "requests": 313
     }
   ],
   "daily": [
@@ -165,71 +165,77 @@
     },
     {
       "date": "2026-11-29",
-      "visitors": 146,
-      "pageViews": 367,
-      "requests": 537
+      "visitors": 174,
+      "pageViews": 406,
+      "requests": 660
+    },
+    {
+      "date": "2026-11-30",
+      "visitors": 122,
+      "pageViews": 369,
+      "requests": 1130
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 113
+      "views": 126
     },
     {
       "path": "/vi/",
-      "views": 35
+      "views": 46
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 31
+      "views": 34
     },
     {
       "path": "/robots.txt",
-      "views": 18
+      "views": 26
+    },
+    {
+      "path": "/config/initializers/secret_token.rb",
+      "views": 20
     },
     {
       "path": "/index.php~",
-      "views": 10
+      "views": 12
     },
     {
-      "path": "/wp-login.php",
-      "views": 5
+      "path": "/deploy.sh",
+      "views": 9
     },
     {
-      "path": "/license.txt",
-      "views": 5
+      "path": "/GoogleService-Info.plist",
+      "views": 9
     },
     {
-      "path": "/.well-known/security.txt",
-      "views": 4
+      "path": "/bower.json",
+      "views": 6
     },
     {
-      "path": "/.git/HEAD",
-      "views": 3
+      "path": "/webpack.config.js",
+      "views": 6
     },
     {
-      "path": "/.env.local",
-      "views": 2
+      "path": "/roundcube/logs/errors.log",
+      "views": 6
     },
     {
-      "path": "/sitemap-index.xml",
-      "views": 2
+      "path": "/sites/default/settings.php.old",
+      "views": 6
     },
     {
-      "path": "/config.json",
-      "views": 2
+      "path": "/.svn/wc.db",
+      "views": 6
     },
     {
-      "path": "/dev/.git-credentials",
-      "views": 2
+      "path": "/_debug_toolbar/",
+      "views": 6
     },
     {
-      "path": "/wp-config.php~",
-      "views": 2
-    },
-    {
-      "path": "/novixa.vn.tar",
-      "views": 2
+      "path": "/.viminfo",
+      "views": 6
     }
   ]
 }
