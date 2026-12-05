@@ -1,81 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-05T07:52:49.446Z",
+  "generatedAt": "2026-12-05T20:33:16.795Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 176,
-    "todayPageViews": 97,
-    "todayRequests": 1010,
-    "last24hVisitors": 560,
-    "last24hPageViews": 1331,
-    "last24hRequests": 6457
+    "todayVisitors": 0,
+    "todayPageViews": 0,
+    "todayRequests": 0,
+    "last24hVisitors": 369,
+    "last24hPageViews": 323,
+    "last24hRequests": 1638
   },
   "hourly": [
-    {
-      "time": "2026-12-04T08:00:00Z",
-      "visitors": 83,
-      "requests": 1795
-    },
-    {
-      "time": "2026-12-04T09:00:00Z",
-      "visitors": 23,
-      "requests": 2422
-    },
-    {
-      "time": "2026-12-04T10:00:00Z",
-      "visitors": 85,
-      "requests": 304
-    },
-    {
-      "time": "2026-12-04T11:00:00Z",
-      "visitors": 55,
-      "requests": 270
-    },
-    {
-      "time": "2026-12-04T12:00:00Z",
-      "visitors": 15,
-      "requests": 23
-    },
-    {
-      "time": "2026-12-04T13:00:00Z",
-      "visitors": 32,
-      "requests": 59
-    },
-    {
-      "time": "2026-12-04T14:00:00Z",
-      "visitors": 10,
-      "requests": 40
-    },
-    {
-      "time": "2026-12-04T15:00:00Z",
-      "visitors": 19,
-      "requests": 34
-    },
-    {
-      "time": "2026-12-04T16:00:00Z",
-      "visitors": 19,
-      "requests": 45
-    },
-    {
-      "time": "2026-12-04T17:00:00Z",
-      "visitors": 14,
-      "requests": 17
-    },
-    {
-      "time": "2026-12-04T18:00:00Z",
-      "visitors": 24,
-      "requests": 38
-    },
-    {
-      "time": "2026-12-04T19:00:00Z",
-      "visitors": 32,
-      "requests": 198
-    },
-    {
-      "time": "2026-12-04T20:00:00Z",
-      "visitors": 16,
-      "requests": 40
-    },
     {
       "time": "2026-12-04T21:00:00Z",
       "visitors": 25,
@@ -128,17 +63,76 @@
     },
     {
       "time": "2026-12-05T07:00:00Z",
+      "visitors": 11,
+      "requests": 11
+    },
+    {
+      "time": "2026-12-05T08:00:00Z",
+      "visitors": 10,
+      "requests": 15
+    },
+    {
+      "time": "2026-12-05T09:00:00Z",
+      "visitors": 11,
+      "requests": 62
+    },
+    {
+      "time": "2026-12-05T10:00:00Z",
+      "visitors": 17,
+      "requests": 22
+    },
+    {
+      "time": "2026-12-05T11:00:00Z",
       "visitors": 9,
+      "requests": 28
+    },
+    {
+      "time": "2026-12-05T12:00:00Z",
+      "visitors": 7,
       "requests": 9
+    },
+    {
+      "time": "2026-12-05T13:00:00Z",
+      "visitors": 15,
+      "requests": 24
+    },
+    {
+      "time": "2026-12-05T14:00:00Z",
+      "visitors": 13,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-05T15:00:00Z",
+      "visitors": 49,
+      "requests": 102
+    },
+    {
+      "time": "2026-12-05T16:00:00Z",
+      "visitors": 8,
+      "requests": 11
+    },
+    {
+      "time": "2026-12-05T17:00:00Z",
+      "visitors": 22,
+      "requests": 28
+    },
+    {
+      "time": "2026-12-05T18:00:00Z",
+      "visitors": 6,
+      "requests": 65
+    },
+    {
+      "time": "2026-12-05T19:00:00Z",
+      "visitors": 11,
+      "requests": 11
+    },
+    {
+      "time": "2026-12-05T20:00:00Z",
+      "visitors": 7,
+      "requests": 73
     }
   ],
   "daily": [
-    {
-      "date": "2026-11-29",
-      "visitors": 174,
-      "pageViews": 406,
-      "requests": 660
-    },
     {
       "date": "2026-11-30",
       "visitors": 280,
@@ -171,71 +165,71 @@
     },
     {
       "date": "2026-12-05",
-      "visitors": 176,
-      "pageViews": 97,
-      "requests": 1010
+      "visitors": 332,
+      "pageViews": 237,
+      "requests": 1484
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 461
-    },
-    {
-      "path": "/vi/",
-      "views": 80
+      "views": 185
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 58
+      "views": 46
+    },
+    {
+      "path": "/vi/",
+      "views": 44
     },
     {
       "path": "/robots.txt",
-      "views": 48
-    },
-    {
-      "path": "/.env",
-      "views": 27
-    },
-    {
-      "path": "/favicon.svg",
-      "views": 23
+      "views": 32
     },
     {
       "path": "/.git/config",
-      "views": 19
-    },
-    {
-      "path": "/config.json",
-      "views": 17
-    },
-    {
-      "path": "/.well-known/acme-challenge/_yDjih_CY_1rBn_c2eFYJb6_LRkDJVf68L_Zowo8lXiyAS4qFSS9tZ_IlxwwfgP7",
-      "views": 17
-    },
-    {
-      "path": "/.well-known/acme-challenge/Pu31yLTTid2VsIN4F4ndhgHUR4kltIlbA3kgbjMm2mW_BSulbdD7xZI_TBg_sbOO",
-      "views": 17
-    },
-    {
-      "path": "/vi/nguoi-dan/",
-      "views": 16
-    },
-    {
-      "path": "/vi/lien-he/",
-      "views": 16
-    },
-    {
-      "path": "/info.php",
       "views": 14
     },
     {
-      "path": "/server-status",
-      "views": 12
+      "path": "/favicon.svg",
+      "views": 11
     },
     {
-      "path": "/.vscode/sftp.json",
-      "views": 12
+      "path": "/current/.env",
+      "views": 9
+    },
+    {
+      "path": "/wp-login.php",
+      "views": 8
+    },
+    {
+      "path": "/opt/.env",
+      "views": 7
+    },
+    {
+      "path": "/.env",
+      "views": 7
+    },
+    {
+      "path": "/mailer/.env",
+      "views": 7
+    },
+    {
+      "path": "/psnlink/.env",
+      "views": 6
+    },
+    {
+      "path": "/shopify/.env",
+      "views": 6
+    },
+    {
+      "path": "/sitemap.xml",
+      "views": 6
+    },
+    {
+      "path": "/wp/.env",
+      "views": 6
     }
   ]
 }
