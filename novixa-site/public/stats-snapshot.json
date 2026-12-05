@@ -1,71 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-04T20:54:18.215Z",
+  "generatedAt": "2026-12-05T07:52:49.446Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 0,
-    "todayPageViews": 0,
-    "todayRequests": 0,
-    "last24hVisitors": 478,
-    "last24hPageViews": 1726,
-    "last24hRequests": 6051
+    "todayVisitors": 176,
+    "todayPageViews": 97,
+    "todayRequests": 1010,
+    "last24hVisitors": 560,
+    "last24hPageViews": 1331,
+    "last24hRequests": 6457
   },
   "hourly": [
-    {
-      "time": "2026-12-03T21:00:00Z",
-      "visitors": 18,
-      "requests": 29
-    },
-    {
-      "time": "2026-12-03T22:00:00Z",
-      "visitors": 2,
-      "requests": 2
-    },
-    {
-      "time": "2026-12-03T23:00:00Z",
-      "visitors": 2,
-      "requests": 2
-    },
-    {
-      "time": "2026-12-04T00:00:00Z",
-      "visitors": 15,
-      "requests": 54
-    },
-    {
-      "time": "2026-12-04T01:00:00Z",
-      "visitors": 11,
-      "requests": 292
-    },
-    {
-      "time": "2026-12-04T02:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
-    {
-      "time": "2026-12-04T03:00:00Z",
-      "visitors": 14,
-      "requests": 297
-    },
-    {
-      "time": "2026-12-04T04:00:00Z",
-      "visitors": 14,
-      "requests": 17
-    },
-    {
-      "time": "2026-12-04T05:00:00Z",
-      "visitors": 19,
-      "requests": 25
-    },
-    {
-      "time": "2026-12-04T06:00:00Z",
-      "visitors": 14,
-      "requests": 63
-    },
-    {
-      "time": "2026-12-04T07:00:00Z",
-      "visitors": 2,
-      "requests": 4
-    },
     {
       "time": "2026-12-04T08:00:00Z",
       "visitors": 83,
@@ -128,8 +73,63 @@
     },
     {
       "time": "2026-12-04T20:00:00Z",
-      "visitors": 12,
-      "requests": 16
+      "visitors": 16,
+      "requests": 40
+    },
+    {
+      "time": "2026-12-04T21:00:00Z",
+      "visitors": 25,
+      "requests": 90
+    },
+    {
+      "time": "2026-12-04T22:00:00Z",
+      "visitors": 13,
+      "requests": 40
+    },
+    {
+      "time": "2026-12-04T23:00:00Z",
+      "visitors": 16,
+      "requests": 32
+    },
+    {
+      "time": "2026-12-05T00:00:00Z",
+      "visitors": 6,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-05T01:00:00Z",
+      "visitors": 25,
+      "requests": 43
+    },
+    {
+      "time": "2026-12-05T02:00:00Z",
+      "visitors": 40,
+      "requests": 53
+    },
+    {
+      "time": "2026-12-05T03:00:00Z",
+      "visitors": 51,
+      "requests": 353
+    },
+    {
+      "time": "2026-12-05T04:00:00Z",
+      "visitors": 19,
+      "requests": 490
+    },
+    {
+      "time": "2026-12-05T05:00:00Z",
+      "visitors": 22,
+      "requests": 27
+    },
+    {
+      "time": "2026-12-05T06:00:00Z",
+      "visitors": 16,
+      "requests": 21
+    },
+    {
+      "time": "2026-12-05T07:00:00Z",
+      "visitors": 9,
+      "requests": 9
     }
   ],
   "daily": [
@@ -165,42 +165,48 @@
     },
     {
       "date": "2026-12-04",
-      "visitors": 460,
-      "pageViews": 1720,
-      "requests": 6018
+      "visitors": 505,
+      "pageViews": 1833,
+      "requests": 6204
+    },
+    {
+      "date": "2026-12-05",
+      "visitors": 176,
+      "pageViews": 97,
+      "requests": 1010
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 430
+      "views": 461
     },
     {
       "path": "/vi/",
-      "views": 90
+      "views": 80
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 53
+      "views": 58
     },
     {
       "path": "/robots.txt",
-      "views": 44
-    },
-    {
-      "path": "/favicon.svg",
-      "views": 27
+      "views": 48
     },
     {
       "path": "/.env",
-      "views": 25
+      "views": 27
     },
     {
-      "path": "/config.json",
+      "path": "/favicon.svg",
+      "views": 23
+    },
+    {
+      "path": "/.git/config",
       "views": 19
     },
     {
-      "path": "/.well-known/acme-challenge/Pu31yLTTid2VsIN4F4ndhgHUR4kltIlbA3kgbjMm2mW_BSulbdD7xZI_TBg_sbOO",
+      "path": "/config.json",
       "views": 17
     },
     {
@@ -208,16 +214,20 @@
       "views": 17
     },
     {
-      "path": "/.git/config",
-      "views": 16
+      "path": "/.well-known/acme-challenge/Pu31yLTTid2VsIN4F4ndhgHUR4kltIlbA3kgbjMm2mW_BSulbdD7xZI_TBg_sbOO",
+      "views": 17
     },
     {
       "path": "/vi/nguoi-dan/",
-      "views": 14
+      "views": 16
+    },
+    {
+      "path": "/vi/lien-he/",
+      "views": 16
     },
     {
       "path": "/info.php",
-      "views": 13
+      "views": 14
     },
     {
       "path": "/server-status",
@@ -225,10 +235,6 @@
     },
     {
       "path": "/.vscode/sftp.json",
-      "views": 12
-    },
-    {
-      "path": "/vi/lien-he/",
       "views": 12
     }
   ]
