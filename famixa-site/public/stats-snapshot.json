@@ -1,71 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-04T21:03:31.332Z",
+  "generatedAt": "2026-12-05T08:09:25.611Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 59,
-    "todayPageViews": 39,
-    "todayRequests": 141,
-    "last24hVisitors": 152,
-    "last24hPageViews": 95,
-    "last24hRequests": 2702
+    "todayVisitors": 51,
+    "todayPageViews": 23,
+    "todayRequests": 642,
+    "last24hVisitors": 166,
+    "last24hPageViews": 113,
+    "last24hRequests": 2227
   },
   "hourly": [
-    {
-      "time": "2026-12-03T22:00:00Z",
-      "visitors": 2,
-      "requests": 7
-    },
-    {
-      "time": "2026-12-03T23:00:00Z",
-      "visitors": 8,
-      "requests": 640
-    },
-    {
-      "time": "2026-12-04T00:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
-    {
-      "time": "2026-12-04T01:00:00Z",
-      "visitors": 5,
-      "requests": 13
-    },
-    {
-      "time": "2026-12-04T02:00:00Z",
-      "visitors": 8,
-      "requests": 20
-    },
-    {
-      "time": "2026-12-04T03:00:00Z",
-      "visitors": 8,
-      "requests": 295
-    },
-    {
-      "time": "2026-12-04T04:00:00Z",
-      "visitors": 8,
-      "requests": 13
-    },
-    {
-      "time": "2026-12-04T05:00:00Z",
-      "visitors": 9,
-      "requests": 19
-    },
-    {
-      "time": "2026-12-04T06:00:00Z",
-      "visitors": 1,
-      "requests": 4
-    },
-    {
-      "time": "2026-12-04T07:00:00Z",
-      "visitors": 12,
-      "requests": 33
-    },
-    {
-      "time": "2026-12-04T08:00:00Z",
-      "visitors": 7,
-      "requests": 220
-    },
     {
       "time": "2026-12-04T09:00:00Z",
       "visitors": 5,
@@ -125,6 +70,66 @@
       "time": "2026-12-04T20:00:00Z",
       "visitors": 13,
       "requests": 27
+    },
+    {
+      "time": "2026-12-04T21:00:00Z",
+      "visitors": 10,
+      "requests": 25
+    },
+    {
+      "time": "2026-12-04T22:00:00Z",
+      "visitors": 10,
+      "requests": 21
+    },
+    {
+      "time": "2026-12-04T23:00:00Z",
+      "visitors": 12,
+      "requests": 106
+    },
+    {
+      "time": "2026-12-05T00:00:00Z",
+      "visitors": 7,
+      "requests": 336
+    },
+    {
+      "time": "2026-12-05T01:00:00Z",
+      "visitors": 6,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-05T02:00:00Z",
+      "visitors": 5,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-05T03:00:00Z",
+      "visitors": 6,
+      "requests": 25
+    },
+    {
+      "time": "2026-12-05T04:00:00Z",
+      "visitors": 10,
+      "requests": 197
+    },
+    {
+      "time": "2026-12-05T05:00:00Z",
+      "visitors": 9,
+      "requests": 29
+    },
+    {
+      "time": "2026-12-05T06:00:00Z",
+      "visitors": 14,
+      "requests": 22
+    },
+    {
+      "time": "2026-12-05T07:00:00Z",
+      "visitors": 3,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-05T08:00:00Z",
+      "visitors": 2,
+      "requests": 2
     }
   ],
   "daily": [
@@ -160,77 +165,77 @@
     },
     {
       "date": "2026-12-04",
-      "visitors": 142,
-      "pageViews": 88,
-      "requests": 2055
+      "visitors": 166,
+      "pageViews": 114,
+      "requests": 2207
     },
     {
       "date": "2026-12-05",
-      "visitors": 59,
-      "pageViews": 39,
-      "requests": 141
+      "visitors": 153,
+      "pageViews": 88,
+      "requests": 935
     }
   ],
   "topPages": [
     {
       "path": "/index.php",
-      "views": 129
+      "views": 160
     },
     {
       "path": "/",
-      "views": 105
+      "views": 106
     },
     {
       "path": "/vi/",
-      "views": 55
+      "views": 59
     },
     {
       "path": "/robots.txt",
-      "views": 20
+      "views": 21
     },
     {
-      "path": "/i.php",
-      "views": 12
-    },
-    {
-      "path": "/2023/.env",
-      "views": 12
+      "path": "/_next/static/chunks/255-2b334ff5c2ee7a81.js",
+      "views": 16
     },
     {
       "path": "/.env.live",
-      "views": 11
-    },
-    {
-      "path": "/.env.local.exported",
-      "views": 10
-    },
-    {
-      "path": "/site/all/libraries/mailchimp/.env",
-      "views": 10
-    },
-    {
-      "path": "/production.log",
-      "views": 10
-    },
-    {
-      "path": "/development.log",
-      "views": 10
-    },
-    {
-      "path": "/www.sql",
-      "views": 10
-    },
-    {
-      "path": "/appsettings.Production.json",
-      "views": 10
+      "views": 13
     },
     {
       "path": "/.env.docker",
+      "views": 10
+    },
+    {
+      "path": "/api/.env",
+      "views": 10
+    },
+    {
+      "path": "/.env.template",
       "views": 9
     },
     {
-      "path": "/Procfile",
+      "path": "/appsettings.Production.json",
       "views": 9
+    },
+    {
+      "path": "/en/",
+      "views": 9
+    },
+    {
+      "path": "/env.production.js",
+      "views": 8
+    },
+    {
+      "path": "/.env.production.local",
+      "views": 8
+    },
+    {
+      "path": "/secrets.yml",
+      "views": 8
+    },
+    {
+      "path": "/.htpasswd.old",
+      "views": 8
     }
   ]
 }
