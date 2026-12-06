@@ -1,71 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-05T20:44:58.395Z",
+  "generatedAt": "2026-12-06T07:55:20.791Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 30,
-    "todayPageViews": 10,
-    "todayRequests": 1897,
-    "last24hVisitors": 131,
-    "last24hPageViews": 83,
-    "last24hRequests": 3136
+    "todayVisitors": 33,
+    "todayPageViews": 20,
+    "todayRequests": 395,
+    "last24hVisitors": 102,
+    "last24hPageViews": 60,
+    "last24hRequests": 2776
   },
   "hourly": [
-    {
-      "time": "2026-12-04T21:00:00Z",
-      "visitors": 10,
-      "requests": 25
-    },
-    {
-      "time": "2026-12-04T22:00:00Z",
-      "visitors": 10,
-      "requests": 21
-    },
-    {
-      "time": "2026-12-04T23:00:00Z",
-      "visitors": 12,
-      "requests": 106
-    },
-    {
-      "time": "2026-12-05T00:00:00Z",
-      "visitors": 7,
-      "requests": 336
-    },
-    {
-      "time": "2026-12-05T01:00:00Z",
-      "visitors": 6,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-05T02:00:00Z",
-      "visitors": 5,
-      "requests": 10
-    },
-    {
-      "time": "2026-12-05T03:00:00Z",
-      "visitors": 6,
-      "requests": 25
-    },
-    {
-      "time": "2026-12-05T04:00:00Z",
-      "visitors": 10,
-      "requests": 197
-    },
-    {
-      "time": "2026-12-05T05:00:00Z",
-      "visitors": 9,
-      "requests": 29
-    },
-    {
-      "time": "2026-12-05T06:00:00Z",
-      "visitors": 14,
-      "requests": 22
-    },
-    {
-      "time": "2026-12-05T07:00:00Z",
-      "visitors": 3,
-      "requests": 7
-    },
     {
       "time": "2026-12-05T08:00:00Z",
       "visitors": 13,
@@ -128,8 +73,63 @@
     },
     {
       "time": "2026-12-05T20:00:00Z",
+      "visitors": 10,
+      "requests": 330
+    },
+    {
+      "time": "2026-12-05T21:00:00Z",
+      "visitors": 3,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-05T22:00:00Z",
+      "visitors": 3,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-05T23:00:00Z",
+      "visitors": 8,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-06T00:00:00Z",
+      "visitors": 6,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-06T01:00:00Z",
+      "visitors": 5,
+      "requests": 17
+    },
+    {
+      "time": "2026-12-06T02:00:00Z",
+      "visitors": 4,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-06T03:00:00Z",
+      "visitors": 8,
+      "requests": 294
+    },
+    {
+      "time": "2026-12-06T04:00:00Z",
+      "visitors": 3,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-06T05:00:00Z",
       "visitors": 9,
-      "requests": 327
+      "requests": 22
+    },
+    {
+      "time": "2026-12-06T06:00:00Z",
+      "visitors": 6,
+      "requests": 15
+    },
+    {
+      "time": "2026-12-06T07:00:00Z",
+      "visitors": 6,
+      "requests": 12
     }
   ],
   "daily": [
@@ -165,37 +165,33 @@
     },
     {
       "date": "2026-12-05",
-      "visitors": 105,
-      "pageViews": 57,
-      "requests": 2984
+      "visitors": 113,
+      "pageViews": 62,
+      "requests": 3021
     },
     {
       "date": "2026-12-06",
-      "visitors": 30,
-      "pageViews": 10,
-      "requests": 1897
+      "visitors": 92,
+      "pageViews": 35,
+      "requests": 2329
     }
   ],
   "topPages": [
     {
       "path": "/index.php",
-      "views": 160
+      "views": 171
     },
     {
       "path": "/",
-      "views": 96
+      "views": 78
     },
     {
       "path": "/vi/",
-      "views": 57
+      "views": 47
     },
     {
       "path": "/robots.txt",
-      "views": 20
-    },
-    {
-      "path": "/_next/static/chunks/255-2b334ff5c2ee7a81.js",
-      "views": 12
+      "views": 19
     },
     {
       "path": "/database.sqlite",
@@ -206,23 +202,11 @@
       "views": 11
     },
     {
-      "path": "/backup.zip",
-      "views": 7
-    },
-    {
       "path": "/latest.tar.gz",
       "views": 7
     },
     {
-      "path": "/sx.php",
-      "views": 6
-    },
-    {
-      "path": "/.env",
-      "views": 6
-    },
-    {
-      "path": "/webroot.tar.gz",
+      "path": "/backup.zip",
       "views": 6
     },
     {
@@ -230,11 +214,27 @@
       "views": 6
     },
     {
-      "path": "/shop.db",
+      "path": "/test.db",
       "views": 6
     },
     {
-      "path": "/test.db",
+      "path": "/sx.php",
+      "views": 6
+    },
+    {
+      "path": "/wp-login.php",
+      "views": 6
+    },
+    {
+      "path": "/webroot.tar.gz",
+      "views": 6
+    },
+    {
+      "path": "/alfa-rex.php",
+      "views": 6
+    },
+    {
+      "path": "/shop.db",
       "views": 6
     }
   ]
