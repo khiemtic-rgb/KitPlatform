@@ -1,76 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-06T20:46:01.694Z",
+  "generatedAt": "2026-12-07T08:42:04.092Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 23,
-    "todayPageViews": 8,
-    "todayRequests": 232,
+    "todayVisitors": 34,
+    "todayPageViews": 21,
+    "todayRequests": 96,
     "last24hVisitors": 89,
     "last24hPageViews": 50,
-    "last24hRequests": 1024
+    "last24hRequests": 506
   },
   "hourly": [
-    {
-      "time": "2026-12-05T21:00:00Z",
-      "visitors": 3,
-      "requests": 10
-    },
-    {
-      "time": "2026-12-05T22:00:00Z",
-      "visitors": 3,
-      "requests": 10
-    },
-    {
-      "time": "2026-12-05T23:00:00Z",
-      "visitors": 8,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-06T00:00:00Z",
-      "visitors": 6,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-06T01:00:00Z",
-      "visitors": 5,
-      "requests": 17
-    },
-    {
-      "time": "2026-12-06T02:00:00Z",
-      "visitors": 4,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-06T03:00:00Z",
-      "visitors": 8,
-      "requests": 294
-    },
-    {
-      "time": "2026-12-06T04:00:00Z",
-      "visitors": 3,
-      "requests": 7
-    },
-    {
-      "time": "2026-12-06T05:00:00Z",
-      "visitors": 9,
-      "requests": 22
-    },
-    {
-      "time": "2026-12-06T06:00:00Z",
-      "visitors": 6,
-      "requests": 15
-    },
-    {
-      "time": "2026-12-06T07:00:00Z",
-      "visitors": 6,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-06T08:00:00Z",
-      "visitors": 9,
-      "requests": 212
-    },
     {
       "time": "2026-12-06T09:00:00Z",
       "visitors": 8,
@@ -130,6 +70,66 @@
       "time": "2026-12-06T20:00:00Z",
       "visitors": 8,
       "requests": 24
+    },
+    {
+      "time": "2026-12-06T21:00:00Z",
+      "visitors": 2,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-06T22:00:00Z",
+      "visitors": 6,
+      "requests": 20
+    },
+    {
+      "time": "2026-12-06T23:00:00Z",
+      "visitors": 3,
+      "requests": 3
+    },
+    {
+      "time": "2026-12-07T00:00:00Z",
+      "visitors": 3,
+      "requests": 5
+    },
+    {
+      "time": "2026-12-07T01:00:00Z",
+      "visitors": 4,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-07T02:00:00Z",
+      "visitors": 2,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-07T03:00:00Z",
+      "visitors": 7,
+      "requests": 13
+    },
+    {
+      "time": "2026-12-07T04:00:00Z",
+      "visitors": 5,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-07T05:00:00Z",
+      "visitors": 6,
+      "requests": 16
+    },
+    {
+      "time": "2026-12-07T06:00:00Z",
+      "visitors": 2,
+      "requests": 3
+    },
+    {
+      "time": "2026-12-07T07:00:00Z",
+      "visitors": 2,
+      "requests": 2
+    },
+    {
+      "time": "2026-12-07T08:00:00Z",
+      "visitors": 3,
+      "requests": 26
     }
   ],
   "daily": [
@@ -165,77 +165,77 @@
     },
     {
       "date": "2026-12-06",
-      "visitors": 81,
-      "pageViews": 45,
-      "requests": 990
+      "visitors": 91,
+      "pageViews": 51,
+      "requests": 1019
     },
     {
       "date": "2026-12-07",
-      "visitors": 23,
-      "pageViews": 8,
-      "requests": 232
+      "visitors": 68,
+      "pageViews": 35,
+      "requests": 357
     }
   ],
   "topPages": [
     {
-      "path": "/index.php",
-      "views": 161
-    },
-    {
       "path": "/",
-      "views": 88
+      "views": 80
     },
     {
       "path": "/vi/",
-      "views": 46
+      "views": 70
     },
     {
-      "path": "/robots.txt",
-      "views": 16
-    },
-    {
-      "path": "/defaults.php",
-      "views": 10
-    },
-    {
-      "path": "/wp-login.php",
-      "views": 6
+      "path": "/index.php",
+      "views": 60
     },
     {
       "path": "/exapi/.env",
-      "views": 6
+      "views": 20
     },
     {
-      "path": "/releases/.env",
-      "views": 5
+      "path": "/joomla/.env",
+      "views": 20
     },
     {
-      "path": "/postmark/.env",
-      "views": 5
+      "path": "/api/v2/.env",
+      "views": 20
     },
     {
-      "path": "/release/.env",
-      "views": 4
+      "path": "/web/.env",
+      "views": 20
     },
     {
-      "path": "/file-manager.php",
-      "views": 4
+      "path": "/robots.txt",
+      "views": 20
     },
     {
-      "path": "/dev/.env",
-      "views": 4
+      "path": "/prestashop/.env",
+      "views": 20
     },
     {
-      "path": "/themes.php",
-      "views": 4
+      "path": "//2020/wp-includes/wlwmanifest.xml",
+      "views": 20
     },
     {
-      "path": "/test.php",
-      "views": 4
+      "path": "/database/.env",
+      "views": 20
     },
     {
-      "path": "/campaign/.env",
-      "views": 4
+      "path": "/wp-json/",
+      "views": 20
+    },
+    {
+      "path": "/vi/sitemap.xml",
+      "views": 10
+    },
+    {
+      "path": "//news/wp-includes/wlwmanifest.xml",
+      "views": 10
+    },
+    {
+      "path": "/api/v1/.env",
+      "views": 10
     }
   ]
 }
