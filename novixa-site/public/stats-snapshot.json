@@ -1,76 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-06T20:35:03.364Z",
+  "generatedAt": "2026-12-07T08:19:47.623Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 0,
-    "todayPageViews": 0,
-    "todayRequests": 0,
-    "last24hVisitors": 279,
-    "last24hPageViews": 1133,
-    "last24hRequests": 3566
+    "todayVisitors": 149,
+    "todayPageViews": 111,
+    "todayRequests": 250,
+    "last24hVisitors": 364,
+    "last24hPageViews": 941,
+    "last24hRequests": 2455
   },
   "hourly": [
-    {
-      "time": "2026-12-05T21:00:00Z",
-      "visitors": 5,
-      "requests": 8
-    },
-    {
-      "time": "2026-12-05T22:00:00Z",
-      "visitors": 3,
-      "requests": 3
-    },
-    {
-      "time": "2026-12-05T23:00:00Z",
-      "visitors": 8,
-      "requests": 8
-    },
-    {
-      "time": "2026-12-06T00:00:00Z",
-      "visitors": 2,
-      "requests": 6
-    },
-    {
-      "time": "2026-12-06T01:00:00Z",
-      "visitors": 8,
-      "requests": 12
-    },
-    {
-      "time": "2026-12-06T02:00:00Z",
-      "visitors": 30,
-      "requests": 41
-    },
-    {
-      "time": "2026-12-06T03:00:00Z",
-      "visitors": 7,
-      "requests": 11
-    },
-    {
-      "time": "2026-12-06T04:00:00Z",
-      "visitors": 11,
-      "requests": 20
-    },
-    {
-      "time": "2026-12-06T05:00:00Z",
-      "visitors": 13,
-      "requests": 44
-    },
-    {
-      "time": "2026-12-06T06:00:00Z",
-      "visitors": 10,
-      "requests": 839
-    },
-    {
-      "time": "2026-12-06T07:00:00Z",
-      "visitors": 15,
-      "requests": 31
-    },
-    {
-      "time": "2026-12-06T08:00:00Z",
-      "visitors": 14,
-      "requests": 570
-    },
     {
       "time": "2026-12-06T09:00:00Z",
       "visitors": 5,
@@ -128,8 +68,68 @@
     },
     {
       "time": "2026-12-06T20:00:00Z",
-      "visitors": 5,
-      "requests": 40
+      "visitors": 14,
+      "requests": 52
+    },
+    {
+      "time": "2026-12-06T21:00:00Z",
+      "visitors": 26,
+      "requests": 33
+    },
+    {
+      "time": "2026-12-06T22:00:00Z",
+      "visitors": 7,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-06T23:00:00Z",
+      "visitors": 3,
+      "requests": 173
+    },
+    {
+      "time": "2026-12-07T00:00:00Z",
+      "visitors": 12,
+      "requests": 26
+    },
+    {
+      "time": "2026-12-07T01:00:00Z",
+      "visitors": 11,
+      "requests": 31
+    },
+    {
+      "time": "2026-12-07T02:00:00Z",
+      "visitors": 4,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-07T03:00:00Z",
+      "visitors": 16,
+      "requests": 22
+    },
+    {
+      "time": "2026-12-07T04:00:00Z",
+      "visitors": 19,
+      "requests": 53
+    },
+    {
+      "time": "2026-12-07T05:00:00Z",
+      "visitors": 10,
+      "requests": 14
+    },
+    {
+      "time": "2026-12-07T06:00:00Z",
+      "visitors": 78,
+      "requests": 88
+    },
+    {
+      "time": "2026-12-07T07:00:00Z",
+      "visitors": 3,
+      "requests": 5
+    },
+    {
+      "time": "2026-12-07T08:00:00Z",
+      "visitors": 2,
+      "requests": 4
     }
   ],
   "daily": [
@@ -165,71 +165,77 @@
     },
     {
       "date": "2026-12-06",
-      "visitors": 265,
-      "pageViews": 1127,
-      "requests": 3546
+      "visitors": 304,
+      "pageViews": 1142,
+      "requests": 3779
+    },
+    {
+      "date": "2026-12-07",
+      "visitors": 149,
+      "pageViews": 111,
+      "requests": 250
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 248
+      "views": 266
     },
     {
       "path": "/vi/",
-      "views": 113
+      "views": 125
     },
     {
       "path": "/cdn-cgi/l/email-protection",
-      "views": 32
-    },
-    {
-      "path": "/.git/config",
-      "views": 19
-    },
-    {
-      "path": "/.env",
-      "views": 18
+      "views": 31
     },
     {
       "path": "/robots.txt",
-      "views": 17
+      "views": 22
     },
     {
-      "path": "/.env.backup2",
-      "views": 17
+      "path": "/.env",
+      "views": 16
     },
     {
-      "path": "/.env.production",
+      "path": "/.git/config",
       "views": 14
     },
     {
-      "path": "/qa/.env",
+      "path": "/.env.backup2",
       "views": 13
     },
     {
-      "path": "/cpanel/phpinfo.php",
-      "views": 12
-    },
-    {
-      "path": "/backup/.env",
-      "views": 12
-    },
-    {
-      "path": "/kafka/.env",
-      "views": 12
-    },
-    {
-      "path": "/shopify/.env",
+      "path": "/favicon.svg",
       "views": 11
     },
     {
-      "path": "/cdn-cgi/rum",
+      "path": "/.env.local",
       "views": 11
     },
     {
-      "path": "/.env.txt",
+      "path": "/vi/tin-tuc/cach-giam-hang-can-han-tai-nha-thuoc-giai-phap-triet-tieu-rui-ro-va-bao-ve-loi-nhuan/",
       "views": 11
+    },
+    {
+      "path": "/.env.production",
+      "views": 11
+    },
+    {
+      "path": "/phpinfo.php",
+      "views": 10
+    },
+    {
+      "path": "/qa/.env",
+      "views": 10
+    },
+    {
+      "path": "/.env~",
+      "views": 10
+    },
+    {
+      "path": "/config.json",
+      "views": 10
     }
   ]
 }
