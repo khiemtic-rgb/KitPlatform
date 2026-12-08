@@ -1,96 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-08T02:24:14.164Z",
+  "generatedAt": "2026-12-08T18:53:22.212Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 7,
-    "todayPageViews": 5,
-    "todayRequests": 17,
-    "last24hVisitors": 83,
-    "last24hPageViews": 310,
-    "last24hRequests": 1174
+    "todayVisitors": 5,
+    "todayPageViews": 2,
+    "todayRequests": 8,
+    "last24hVisitors": 87,
+    "last24hPageViews": 40,
+    "last24hRequests": 208
   },
   "hourly": [
-    {
-      "time": "2026-12-07T03:00:00Z",
-      "visitors": 7,
-      "requests": 13
-    },
-    {
-      "time": "2026-12-07T04:00:00Z",
-      "visitors": 5,
-      "requests": 14
-    },
-    {
-      "time": "2026-12-07T05:00:00Z",
-      "visitors": 6,
-      "requests": 16
-    },
-    {
-      "time": "2026-12-07T06:00:00Z",
-      "visitors": 2,
-      "requests": 3
-    },
-    {
-      "time": "2026-12-07T07:00:00Z",
-      "visitors": 2,
-      "requests": 2
-    },
-    {
-      "time": "2026-12-07T08:00:00Z",
-      "visitors": 3,
-      "requests": 26
-    },
-    {
-      "time": "2026-12-07T09:00:00Z",
-      "visitors": 2,
-      "requests": 6
-    },
-    {
-      "time": "2026-12-07T10:00:00Z",
-      "visitors": 4,
-      "requests": 367
-    },
-    {
-      "time": "2026-12-07T11:00:00Z",
-      "visitors": 4,
-      "requests": 6
-    },
-    {
-      "time": "2026-12-07T12:00:00Z",
-      "visitors": 4,
-      "requests": 7
-    },
-    {
-      "time": "2026-12-07T13:00:00Z",
-      "visitors": 5,
-      "requests": 620
-    },
-    {
-      "time": "2026-12-07T14:00:00Z",
-      "visitors": 6,
-      "requests": 32
-    },
-    {
-      "time": "2026-12-07T15:00:00Z",
-      "visitors": 5,
-      "requests": 9
-    },
-    {
-      "time": "2026-12-07T16:00:00Z",
-      "visitors": 2,
-      "requests": 3
-    },
-    {
-      "time": "2026-12-07T17:00:00Z",
-      "visitors": 5,
-      "requests": 9
-    },
-    {
-      "time": "2026-12-07T18:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
     {
       "time": "2026-12-07T19:00:00Z",
       "visitors": 4,
@@ -120,15 +40,94 @@
       "time": "2026-12-08T01:00:00Z",
       "visitors": 6,
       "requests": 14
+    },
+    {
+      "time": "2026-12-08T02:00:00Z",
+      "visitors": 4,
+      "requests": 23
+    },
+    {
+      "time": "2026-12-08T03:00:00Z",
+      "visitors": 2,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-08T04:00:00Z",
+      "visitors": 3,
+      "requests": 4
+    },
+    {
+      "time": "2026-12-08T05:00:00Z",
+      "visitors": 4,
+      "requests": 8
+    },
+    {
+      "time": "2026-12-08T06:00:00Z",
+      "visitors": 2,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-08T07:00:00Z",
+      "visitors": 3,
+      "requests": 5
+    },
+    {
+      "time": "2026-12-08T08:00:00Z",
+      "visitors": 2,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-08T09:00:00Z",
+      "visitors": 5,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-08T10:00:00Z",
+      "visitors": 2,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-08T11:00:00Z",
+      "visitors": 13,
+      "requests": 28
+    },
+    {
+      "time": "2026-12-08T12:00:00Z",
+      "visitors": 8,
+      "requests": 11
+    },
+    {
+      "time": "2026-12-08T13:00:00Z",
+      "visitors": 5,
+      "requests": 9
+    },
+    {
+      "time": "2026-12-08T14:00:00Z",
+      "visitors": 5,
+      "requests": 8
+    },
+    {
+      "time": "2026-12-08T15:00:00Z",
+      "visitors": 4,
+      "requests": 17
+    },
+    {
+      "time": "2026-12-08T16:00:00Z",
+      "visitors": 6,
+      "requests": 19
+    },
+    {
+      "time": "2026-12-08T17:00:00Z",
+      "visitors": 4,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-08T18:00:00Z",
+      "visitors": 1,
+      "requests": 2
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-02",
-      "visitors": 119,
-      "pageViews": 98,
-      "requests": 681
-    },
     {
       "date": "2026-12-03",
       "visitors": 124,
@@ -161,71 +160,77 @@
     },
     {
       "date": "2026-12-08",
-      "visitors": 29,
-      "pageViews": 14,
-      "requests": 50
+      "visitors": 73,
+      "pageViews": 35,
+      "requests": 189
+    },
+    {
+      "date": "2026-12-09",
+      "visitors": 5,
+      "pageViews": 2,
+      "requests": 8
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 84
+      "views": 77
     },
     {
       "path": "/vi/",
-      "views": 48
+      "views": 33
     },
     {
       "path": "/robots.txt",
-      "views": 20
+      "views": 17
     },
     {
-      "path": "/vi/goi-cha-me/",
-      "views": 10
+      "path": "/.env",
+      "views": 5
     },
     {
-      "path": "/en/",
-      "views": 8
+      "path": "/_next/static/chunks/app/layout-61d844beb350cbce.js",
+      "views": 3
     },
     {
-      "path": "/vi/huong-dan/chon-thanh-vien/",
-      "views": 8
+      "path": "/_next/static/chunks/app/vi/page-7ff7539ff3a26fd8.js",
+      "views": 3
     },
     {
-      "path": "/app/config/parameters.yml",
-      "views": 6
+      "path": "/media/system/js/core.js",
+      "views": 3
     },
     {
-      "path": "/credentials.js",
-      "views": 6
+      "path": "/_next/static/chunks/webpack-fddcf5b4cf83a013.js",
+      "views": 3
     },
     {
-      "path": "/vi/goi-cha-me/cha-me-nen-xin-loi-con-khi-nao-bai-hoc-ve-su-tu-te-va-long-dung-cam-trong-gia-dinh/",
-      "views": 6
+      "path": "/_next/static/chunks/255-2b334ff5c2ee7a81.js",
+      "views": 2
     },
     {
-      "path": "/vi/chinh-sach-bao-mat/",
-      "views": 6
+      "path": "/_next/static/chunks/172-3a6b8d7e623dbc38.js",
+      "views": 2
     },
     {
-      "path": "/v2/.env",
-      "views": 6
+      "path": "/laravel/.env",
+      "views": 2
     },
     {
-      "path": "/robomongo.json",
-      "views": 6
+      "path": "/_next/static/chunks/344-fe0ae2682969a3c2.js",
+      "views": 2
     },
     {
-      "path": "/vi/ve-famixa/",
-      "views": 6
+      "path": "/images/quote-lan-card.png",
+      "views": 2
     },
     {
-      "path": "/vi/dieu-khoan/",
-      "views": 6
+      "path": "/_next/static/chunks/718-c7a6f5b83d985c4e.js",
+      "views": 2
     },
     {
-      "path": "/config/.env",
-      "views": 6
+      "path": "/_next/static/chunks/main-app-b08cd05910a2be73.js",
+      "views": 2
     }
   ]
 }
