@@ -1,86 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-09T11:46:59.661Z",
+  "generatedAt": "2026-12-10T03:25:05.966Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 68,
-    "todayPageViews": 40,
-    "todayRequests": 198,
-    "last24hVisitors": 110,
-    "last24hPageViews": 59,
-    "last24hRequests": 301
+    "todayVisitors": 37,
+    "todayPageViews": 28,
+    "todayRequests": 118,
+    "last24hVisitors": 198,
+    "last24hPageViews": 144,
+    "last24hRequests": 541
   },
   "hourly": [
-    {
-      "time": "2026-12-08T12:00:00Z",
-      "visitors": 8,
-      "requests": 11
-    },
-    {
-      "time": "2026-12-08T13:00:00Z",
-      "visitors": 5,
-      "requests": 9
-    },
-    {
-      "time": "2026-12-08T14:00:00Z",
-      "visitors": 5,
-      "requests": 8
-    },
-    {
-      "time": "2026-12-08T15:00:00Z",
-      "visitors": 4,
-      "requests": 17
-    },
-    {
-      "time": "2026-12-08T16:00:00Z",
-      "visitors": 6,
-      "requests": 19
-    },
-    {
-      "time": "2026-12-08T17:00:00Z",
-      "visitors": 4,
-      "requests": 6
-    },
-    {
-      "time": "2026-12-08T18:00:00Z",
-      "visitors": 4,
-      "requests": 7
-    },
-    {
-      "time": "2026-12-08T19:00:00Z",
-      "visitors": 1,
-      "requests": 1
-    },
-    {
-      "time": "2026-12-08T20:00:00Z",
-      "visitors": 7,
-      "requests": 12
-    },
-    {
-      "time": "2026-12-08T21:00:00Z",
-      "visitors": 7,
-      "requests": 9
-    },
-    {
-      "time": "2026-12-08T22:00:00Z",
-      "visitors": 2,
-      "requests": 4
-    },
-    {
-      "time": "2026-12-09T00:00:00Z",
-      "visitors": 1,
-      "requests": 3
-    },
-    {
-      "time": "2026-12-09T01:00:00Z",
-      "visitors": 4,
-      "requests": 11
-    },
-    {
-      "time": "2026-12-09T03:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
     {
       "time": "2026-12-09T04:00:00Z",
       "visitors": 14,
@@ -118,17 +48,91 @@
     },
     {
       "time": "2026-12-09T11:00:00Z",
-      "visitors": 18,
-      "requests": 50
+      "visitors": 20,
+      "requests": 53
+    },
+    {
+      "time": "2026-12-09T12:00:00Z",
+      "visitors": 3,
+      "requests": 56
+    },
+    {
+      "time": "2026-12-09T13:00:00Z",
+      "visitors": 8,
+      "requests": 17
+    },
+    {
+      "time": "2026-12-09T14:00:00Z",
+      "visitors": 4,
+      "requests": 6
+    },
+    {
+      "time": "2026-12-09T15:00:00Z",
+      "visitors": 4,
+      "requests": 9
+    },
+    {
+      "time": "2026-12-09T16:00:00Z",
+      "visitors": 6,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-09T17:00:00Z",
+      "visitors": 28,
+      "requests": 28
+    },
+    {
+      "time": "2026-12-09T18:00:00Z",
+      "visitors": 13,
+      "requests": 18
+    },
+    {
+      "time": "2026-12-09T19:00:00Z",
+      "visitors": 12,
+      "requests": 25
+    },
+    {
+      "time": "2026-12-09T20:00:00Z",
+      "visitors": 8,
+      "requests": 13
+    },
+    {
+      "time": "2026-12-09T21:00:00Z",
+      "visitors": 8,
+      "requests": 23
+    },
+    {
+      "time": "2026-12-09T22:00:00Z",
+      "visitors": 10,
+      "requests": 12
+    },
+    {
+      "time": "2026-12-09T23:00:00Z",
+      "visitors": 11,
+      "requests": 27
+    },
+    {
+      "time": "2026-12-10T00:00:00Z",
+      "visitors": 11,
+      "requests": 48
+    },
+    {
+      "time": "2026-12-10T01:00:00Z",
+      "visitors": 12,
+      "requests": 27
+    },
+    {
+      "time": "2026-12-10T02:00:00Z",
+      "visitors": 9,
+      "requests": 34
+    },
+    {
+      "time": "2026-12-10T03:00:00Z",
+      "visitors": 5,
+      "requests": 9
     }
   ],
   "daily": [
-    {
-      "date": "2026-12-03",
-      "visitors": 124,
-      "pageViews": 80,
-      "requests": 981
-    },
     {
       "date": "2026-12-04",
       "visitors": 166,
@@ -161,71 +165,77 @@
     },
     {
       "date": "2026-12-09",
-      "visitors": 93,
-      "pageViews": 49,
-      "requests": 237
+      "visitors": 169,
+      "pageViews": 121,
+      "requests": 442
+    },
+    {
+      "date": "2026-12-10",
+      "visitors": 127,
+      "pageViews": 86,
+      "requests": 264
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 92
+      "views": 95
     },
     {
       "path": "/vi/",
-      "views": 42
+      "views": 72
     },
     {
       "path": "/robots.txt",
-      "views": 22
+      "views": 21
     },
     {
-      "path": "/_next/static/chunks/main-app-b08cd05910a2be73.js",
-      "views": 5
+      "path": "/en/",
+      "views": 15
     },
     {
-      "path": "/_next/static/chunks/webpack-fddcf5b4cf83a013.js",
-      "views": 5
-    },
-    {
-      "path": "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
-      "views": 4
-    },
-    {
-      "path": "/_next/static/chunks/255-2b334ff5c2ee7a81.js",
-      "views": 4
-    },
-    {
-      "path": "/_next/static/css/9b6b035010821633.css",
-      "views": 4
+      "path": "/vi/dieu-khoan/",
+      "views": 11
     },
     {
       "path": "/_next/static/chunks/app/layout-0145de3dad7270cf.js",
-      "views": 4
+      "views": 11
+    },
+    {
+      "path": "/_next/static/chunks/webpack-fddcf5b4cf83a013.js",
+      "views": 11
+    },
+    {
+      "path": "/vi/ve-famixa/",
+      "views": 10
+    },
+    {
+      "path": "/images/banner-right.png",
+      "views": 9
+    },
+    {
+      "path": "/_next/static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "views": 9
     },
     {
       "path": "/_next/static/chunks/172-3a6b8d7e623dbc38.js",
-      "views": 4
-    },
-    {
-      "path": "/media/system/js/core.js",
-      "views": 4
-    },
-    {
-      "path": "/_next/static/chunks/718-c7a6f5b83d985c4e.js",
-      "views": 4
-    },
-    {
-      "path": "/.env",
-      "views": 3
-    },
-    {
-      "path": "/_next/static/chunks/app/vi/page-7ff7539ff3a26fd8.js",
-      "views": 3
+      "views": 8
     },
     {
       "path": "/_next/static/chunks/344-fe0ae2682969a3c2.js",
-      "views": 3
+      "views": 8
+    },
+    {
+      "path": "/favicon-32.png",
+      "views": 8
+    },
+    {
+      "path": "/_next/static/chunks/main-app-b08cd05910a2be73.js",
+      "views": 8
+    },
+    {
+      "path": "/_next/static/css/9b6b035010821633.css",
+      "views": 8
     }
   ]
 }
