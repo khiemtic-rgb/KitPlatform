@@ -1,96 +1,16 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-10T23:15:15.804Z",
+  "generatedAt": "2026-12-11T15:29:43.947Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
-    "todayVisitors": 36,
-    "todayPageViews": 15,
-    "todayRequests": 50,
-    "last24hVisitors": 126,
-    "last24hPageViews": 75,
-    "last24hRequests": 1438
+    "todayVisitors": 53,
+    "todayPageViews": 31,
+    "todayRequests": 162,
+    "last24hVisitors": 86,
+    "last24hPageViews": 46,
+    "last24hRequests": 212
   },
   "hourly": [
-    {
-      "time": "2026-12-10T00:00:00Z",
-      "visitors": 11,
-      "requests": 48
-    },
-    {
-      "time": "2026-12-10T01:00:00Z",
-      "visitors": 12,
-      "requests": 27
-    },
-    {
-      "time": "2026-12-10T02:00:00Z",
-      "visitors": 9,
-      "requests": 34
-    },
-    {
-      "time": "2026-12-10T03:00:00Z",
-      "visitors": 10,
-      "requests": 21
-    },
-    {
-      "time": "2026-12-10T04:00:00Z",
-      "visitors": 3,
-      "requests": 5
-    },
-    {
-      "time": "2026-12-10T05:00:00Z",
-      "visitors": 6,
-      "requests": 11
-    },
-    {
-      "time": "2026-12-10T06:00:00Z",
-      "visitors": 5,
-      "requests": 7
-    },
-    {
-      "time": "2026-12-10T07:00:00Z",
-      "visitors": 4,
-      "requests": 4
-    },
-    {
-      "time": "2026-12-10T08:00:00Z",
-      "visitors": 4,
-      "requests": 8
-    },
-    {
-      "time": "2026-12-10T09:00:00Z",
-      "visitors": 5,
-      "requests": 589
-    },
-    {
-      "time": "2026-12-10T10:00:00Z",
-      "visitors": 4,
-      "requests": 8
-    },
-    {
-      "time": "2026-12-10T11:00:00Z",
-      "visitors": 4,
-      "requests": 6
-    },
-    {
-      "time": "2026-12-10T12:00:00Z",
-      "visitors": 5,
-      "requests": 16
-    },
-    {
-      "time": "2026-12-10T13:00:00Z",
-      "visitors": 6,
-      "requests": 592
-    },
-    {
-      "time": "2026-12-10T14:00:00Z",
-      "visitors": 1,
-      "requests": 3
-    },
-    {
-      "time": "2026-12-10T15:00:00Z",
-      "visitors": 5,
-      "requests": 9
-    },
     {
       "time": "2026-12-10T17:00:00Z",
       "visitors": 1,
@@ -120,6 +40,86 @@
       "time": "2026-12-10T22:00:00Z",
       "visitors": 3,
       "requests": 5
+    },
+    {
+      "time": "2026-12-11T00:00:00Z",
+      "visitors": 6,
+      "requests": 7
+    },
+    {
+      "time": "2026-12-11T01:00:00Z",
+      "visitors": 8,
+      "requests": 15
+    },
+    {
+      "time": "2026-12-11T02:00:00Z",
+      "visitors": 3,
+      "requests": 32
+    },
+    {
+      "time": "2026-12-11T03:00:00Z",
+      "visitors": 4,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-11T04:00:00Z",
+      "visitors": 3,
+      "requests": 5
+    },
+    {
+      "time": "2026-12-11T05:00:00Z",
+      "visitors": 3,
+      "requests": 10
+    },
+    {
+      "time": "2026-12-11T06:00:00Z",
+      "visitors": 2,
+      "requests": 2
+    },
+    {
+      "time": "2026-12-11T07:00:00Z",
+      "visitors": 1,
+      "requests": 1
+    },
+    {
+      "time": "2026-12-11T08:00:00Z",
+      "visitors": 3,
+      "requests": 9
+    },
+    {
+      "time": "2026-12-11T09:00:00Z",
+      "visitors": 5,
+      "requests": 34
+    },
+    {
+      "time": "2026-12-11T10:00:00Z",
+      "visitors": 5,
+      "requests": 11
+    },
+    {
+      "time": "2026-12-11T11:00:00Z",
+      "visitors": 1,
+      "requests": 3
+    },
+    {
+      "time": "2026-12-11T12:00:00Z",
+      "visitors": 2,
+      "requests": 2
+    },
+    {
+      "time": "2026-12-11T13:00:00Z",
+      "visitors": 3,
+      "requests": 13
+    },
+    {
+      "time": "2026-12-11T14:00:00Z",
+      "visitors": 2,
+      "requests": 2
+    },
+    {
+      "time": "2026-12-11T15:00:00Z",
+      "visitors": 3,
+      "requests": 6
     }
   ],
   "daily": [
@@ -161,71 +161,71 @@
     },
     {
       "date": "2026-12-11",
-      "visitors": 36,
-      "pageViews": 15,
-      "requests": 50
+      "visitors": 90,
+      "pageViews": 46,
+      "requests": 212
     }
   ],
   "topPages": [
     {
       "path": "/",
-      "views": 77
+      "views": 66
     },
     {
       "path": "/vi/",
-      "views": 43
-    },
-    {
-      "path": "/aws_credentials",
-      "views": 23
+      "views": 36
     },
     {
       "path": "/robots.txt",
-      "views": 15
+      "views": 11
     },
     {
-      "path": "/db.bak",
-      "views": 10
+      "path": "/images/blog/dong-hanh-cung-con-dung-chi-kiem-tra-khi-con-lam-sai.png",
+      "views": 3
     },
     {
-      "path": "/.env-dist",
-      "views": 10
+      "path": "/wp-login.php",
+      "views": 3
     },
     {
-      "path": "/.travis.yml",
-      "views": 10
+      "path": "/doiconvs.php",
+      "views": 2
     },
     {
-      "path": "/core",
-      "views": 10
+      "path": "/gdftps.php",
+      "views": 2
     },
     {
-      "path": "/en/",
-      "views": 9
+      "path": "/schallfuns.php",
+      "views": 2
     },
     {
-      "path": "/node-api/.env",
-      "views": 8
+      "path": "/delpaths.php",
+      "views": 2
     },
     {
-      "path": "/wp/.env",
-      "views": 8
+      "path": "/filefuns.php",
+      "views": 2
     },
     {
-      "path": "/sftp.json",
-      "views": 8
+      "path": "/wp-content/txets.php",
+      "views": 2
     },
     {
-      "path": "/.env_dev",
-      "views": 8
+      "path": "/adminfuns.php",
+      "views": 2
     },
     {
-      "path": "/.env.php",
-      "views": 8
+      "path": "/siteheads.php",
+      "views": 2
     },
     {
-      "path": "/secrets.env",
-      "views": 8
+      "path": "/userfuns.php",
+      "views": 2
+    },
+    {
+      "path": "/wp-content/schallfuns.php",
+      "views": 2
     }
   ]
 }
