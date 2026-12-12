@@ -168,7 +168,7 @@ Cấu hình trong `src/i18n/vi.json` → mục `contact`:
 | `facebookUrl` | `https://www.facebook.com/tenfanpage` |
 | `facebookPageName` | `Novixa` |
 
-Form gửi email qua [Formsubmit](https://formsubmit.co) → `care@novixa.vn`. **Lần đầu** cần bấm link xác nhận trong email Formsubmit gửi tới hộp thư.
+Form gửi về `form.novixa.vn` (Cloudflare Worker trong `form-mail/`), Worker gửi email thẳng về hộp thư Novixa. Deploy riêng: `npx wrangler deploy -c form-mail/wrangler.jsonc`, secret `MAIL_TO` = hộp thư đã xác minh trong Email Routing. Test: `node --test form-mail/worker.test.mjs`. **Deploy Worker trước, web sau.**
 
 ## Theo dõi lượt truy cập
 

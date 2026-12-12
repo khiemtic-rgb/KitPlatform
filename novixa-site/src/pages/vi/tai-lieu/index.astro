@@ -12,13 +12,12 @@ import {
   type DocItem,
 } from '../../../lib/docs-catalog';
 import { benefitIcon, cardIcon, navIcon } from '../../../lib/docs-icons';
-import { absoluteUrl } from '../../../lib/site';
+import { absoluteUrl, FORM_URL } from '../../../lib/site';
 import '../../../styles/global.css';
 import '../../../styles/docs-library.css';
 
 const m = t('vi');
 const d = m.docs;
-const email = m.contact.emailAddress;
 const docs = getDocsSorted();
 const docCount = docs.length;
 
@@ -88,11 +87,9 @@ const benefits = [
         <form
           class="lib-subscribe__form"
           method="POST"
-          action={`https://formsubmit.co/${encodeURIComponent(email)}`}
+          action={FORM_URL}
         >
           <input type="hidden" name="_subject" value="Đăng ký nhận tài liệu — novixa.vn" />
-          <input type="hidden" name="_captcha" value="false" />
-          <input type="hidden" name="_template" value="table" />
           <input type="hidden" name="_next" value={absoluteUrl('/vi/tai-lieu/?subscribed=1')} />
           <input type="text" name="_honey" class="lib-honey" tabindex="-1" autocomplete="off" />
           <label class="visually-hidden" for="lib-sub-email">{d.subscribeEmail}</label>
@@ -336,8 +333,6 @@ const benefits = [
       <p class="docs-modal__lead" data-docs-lead>{d.formLead}</p>
       <form class="docs-form" method="POST" data-docs-form>
         <input type="hidden" name="_subject" value="Tải tài liệu từ novixa.vn" data-docs-subject />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_next" value="" data-docs-next />
         <input type="hidden" name="document" value="" data-docs-slug />
         <input type="hidden" name="document_title" value="" data-docs-title />
@@ -357,7 +352,7 @@ const benefits = [
   </div>
 </BaseLayout>
 
-<script define:vars={{ email, thanksBase: absoluteUrl('/vi/tai-lieu/cam-on/') }}>
+<script define:vars={{ formUrl: FORM_URL, thanksBase: absoluteUrl('/vi/tai-lieu/cam-on/') }}>
   const modal = document.querySelector('[data-docs-modal]');
   const form = document.querySelector('[data-docs-form]');
   const lead = document.querySelector('[data-docs-lead]');
@@ -375,7 +370,7 @@ const benefits = [
   let navFilter = 'all';
   let accessFilter = 'all';
 
-  form?.setAttribute('action', 'https://formsubmit.co/' + encodeURIComponent(email));
+  form?.setAttribute('action', formUrl);
 
   const openModal = (slug, title) => {
     slugInput.value = slug;
