@@ -1023,10 +1023,10 @@ internal sealed class InventoryRepository
         string tableName,
         CancellationToken cancellationToken)
     {
-        var sql = $"""
-            SELECT COUNT(*)::int + 1 FROM {tableName} WHERE tenant_id = @TenantId
-            """;
-        var seq = await conn.QuerySingleAsync<int>(sql, new { TenantId }, tx);
+        var seq = await conn.QuerySingleAsync<int>(
+            DocumentNumberSql.NextSequence(tableName),
+            new { TenantId, Pattern = DocumentNumberSql.Pattern(prefix) },
+            tx);
         return $"{prefix}-{seq:D6}";
     }
 

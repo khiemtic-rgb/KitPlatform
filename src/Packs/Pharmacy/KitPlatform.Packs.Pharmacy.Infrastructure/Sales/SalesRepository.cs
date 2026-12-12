@@ -3857,10 +3857,10 @@ internal sealed class SalesRepository
         IDbTransaction tx,
         CancellationToken cancellationToken)
     {
-        const string sql = """
-            SELECT COUNT(*)::int + 1 FROM customer_payments WHERE tenant_id = @TenantId
-            """;
-        var seq = await conn.QuerySingleAsync<int>(sql, new { TenantId }, tx);
+        var seq = await conn.QuerySingleAsync<int>(
+            DocumentNumberSql.NextSequence("customer_payments"),
+            new { TenantId, Pattern = DocumentNumberSql.Pattern("THU") },
+            tx);
         return $"THU-{seq:D6}";
     }
 

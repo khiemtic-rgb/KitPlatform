@@ -223,12 +223,8 @@ internal sealed class PrescriberPortalPrescriptionRepository
         await using var tx = await conn.BeginTransactionAsync(cancellationToken);
 
         var seq = await conn.QuerySingleAsync<int>(
-            """
-            SELECT COUNT(*)::int + 1
-            FROM pack_pharmacy.electronic_prescriptions
-            WHERE tenant_id = @TenantId
-            """,
-            new { TenantId = tenantId },
+            DocumentNumberSql.NextSequence("pack_pharmacy.electronic_prescriptions"),
+            new { TenantId = tenantId, Pattern = DocumentNumberSql.Pattern("RX") },
             tx);
         var prescriptionCode = $"RX-{seq:D6}";
 
