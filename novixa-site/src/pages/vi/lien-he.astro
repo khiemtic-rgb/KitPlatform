@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import FormSent from '../../components/FormSent.astro';
 import { t } from '../../i18n';
 import { contactLanding as p } from '../../lib/contact-landing';
 import '../../styles/global.css';
@@ -10,7 +11,6 @@ import '../../styles/contact-landing.css';
 const m = t('vi');
 const c = m.contact;
 const co = m.company;
-const sent = Astro.url.searchParams.get('sent') === '1';
 
 const nextUrl = new URL(Astro.url);
 nextUrl.searchParams.set('sent', '1');
@@ -87,14 +87,7 @@ const whyIcons = [
               {p.form.titleBefore}<em>{p.form.titleAccent}</em>
             </h2>
 
-            {
-              sent && (
-                <div class="ct-alert" role="status">
-                  <strong>{c.successTitle}</strong>
-                  <p>{c.successMessage}</p>
-                </div>
-              )
-            }
+            <FormSent title={c.successTitle} message={c.successMessage} />
 
             <form
               class="ct-form"
@@ -148,11 +141,10 @@ const whyIcons = [
               </div>
 
               <div class="ct-field">
-                <label for="message">{p.form.needs} *</label>
+                <label for="message">{p.form.needs}</label>
                 <textarea
                   id="message"
                   name="message"
-                  required
                   placeholder={p.form.needsPlaceholder}
                 ></textarea>
               </div>

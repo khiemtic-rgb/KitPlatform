@@ -1,6 +1,6 @@
 export type LegalDocType = 'luat' | 'nghi-dinh' | 'thong-tu';
 
-export type LegalDocStatus = 'hieu-luc' | 'sua-doi' | 'theo-doi';
+export type LegalDocStatus = 'hieu-luc' | 'sua-doi' | 'theo-doi' | 'het-hieu-luc';
 
 export type LegalCategoryId =
   | 'luat-cot-loi'
@@ -50,6 +50,7 @@ export const LEGAL_STATUS_LABELS: Record<LegalDocStatus, string> = {
   'hieu-luc': 'Còn hiệu lực',
   'sua-doi': 'Đã được sửa đổi / bổ sung',
   'theo-doi': 'Đang theo dõi cập nhật',
+  'het-hieu-luc': 'Đã có văn bản thay thế',
 };
 
 /** Tìm trên CSDL quốc gia VBPL theo số hiệu */
@@ -125,7 +126,7 @@ export const LEGAL_DOCS: LegalDoc[] = [
     categoryId: 'luat-cot-loi',
     issuedDate: '2016-04-06',
     effectiveDate: '2017-01-01',
-    status: 'theo-doi',
+    status: 'sua-doi',
     agency: 'Quốc hội',
     summary:
       'Khung pháp lý gốc về chính sách dược, kinh doanh dược, đăng ký–lưu hành–thu hồi thuốc và quản lý chất lượng.',
@@ -133,13 +134,13 @@ export const LEGAL_DOCS: LegalDoc[] = [
       'Quy định chính sách Nhà nước về dược; hành nghề và kinh doanh dược.',
       'Đăng ký, lưu hành, thu hồi thuốc và nguyên liệu làm thuốc; quản lý chất lượng và giá thuốc.',
       'Áp dụng trực tiếp cho nhà thuốc, cơ sở phân phối, sản xuất và cơ sở khám chữa bệnh có hoạt động dược.',
-      'Đang có định hướng sửa đổi, bổ sung — cần theo dõi văn bản mới thay thế/bổ sung.',
+      'Đã được sửa đổi, bổ sung bởi Luật số 44/2024/QH15, áp dụng từ ngày 01/7/2025.',
     ],
     pharmacyRelevant: true,
     tags: ['duoc', 'nha-thuoc', 'kinh-doanh'],
-    relatedSlugs: ['nghi-dinh-54-2017', 'nghi-dinh-155-2018', 'thong-tu-02-2018-gpp'],
+    relatedSlugs: ['nghi-dinh-163-2025', 'thong-tu-02-2018-gpp', 'thong-tu-11-2025-gpp'],
     sourceUrl: 'https://vbpl.vn/boyte/Pages/vbpq-thuoctinh.aspx?ItemID=101886',
-    note: 'Luật sửa đổi, bổ sung một số điều của Luật Dược đang trong quá trình hoàn thiện/cập nhật.',
+    note: 'Đọc cùng Luật số 44/2024/QH15 và Nghị định 163/2025/NĐ-CP để có quy định đang áp dụng.',
   },
   {
     slug: 'luat-bao-hiem-y-te-25-2008',
@@ -214,6 +215,27 @@ export const LEGAL_DOCS: LegalDoc[] = [
 
   // ——— 2. Dược & Mỹ phẩm ———
   {
+    slug: 'nghi-dinh-163-2025',
+    number: '163/2025/NĐ-CP',
+    title: 'Nghị định 163/2025/NĐ-CP hướng dẫn Luật Dược',
+    shortTitle: 'NĐ 163/2025 — Hướng dẫn Luật Dược',
+    type: 'nghi-dinh',
+    categoryId: 'duoc-my-pham',
+    issuedDate: '2025-06-29',
+    effectiveDate: '2025-07-01',
+    status: 'hieu-luc',
+    agency: 'Chính phủ',
+    summary: 'Hướng dẫn Luật Dược sau lần sửa đổi năm 2024, thay Nghị định 54/2017/NĐ-CP.',
+    overview: [
+      'Quy định chi tiết và biện pháp thi hành Luật Dược sau khi được sửa đổi bởi Luật số 44/2024/QH15.',
+      'Chủ nhà thuốc dùng văn bản này khi tra cứu thủ tục kinh doanh dược từ ngày 01/7/2025.',
+    ],
+    pharmacyRelevant: true,
+    tags: ['kinh-doanh', 'nha-thuoc'],
+    relatedSlugs: ['luat-duoc-105-2016', 'thong-tu-11-2025-gpp', 'nghi-dinh-54-2017'],
+    sourceUrl: vbplSearch('163/2025/NĐ-CP'),
+  },
+  {
     slug: 'nghi-dinh-54-2017',
     number: '54/2017/NĐ-CP',
     title: 'Nghị định 54/2017/NĐ-CP hướng dẫn Luật Dược',
@@ -222,18 +244,19 @@ export const LEGAL_DOCS: LegalDoc[] = [
     categoryId: 'duoc-my-pham',
     issuedDate: '2017-05-08',
     effectiveDate: '2017-07-01',
-    status: 'sua-doi',
+    status: 'het-hieu-luc',
+    note: 'Từ ngày 01/7/2025, Nghị định 163/2025/NĐ-CP thay thế nghị định này.',
     agency: 'Chính phủ',
     summary:
       'Hướng dẫn chi tiết Luật Dược: điều kiện kinh doanh thuốc, xuất nhập khẩu, quản lý giá và các biện pháp thi hành.',
     overview: [
       'Quy định điều kiện kinh doanh dược, hồ sơ–thủ tục cấp giấy chứng nhận đủ điều kiện.',
       'Xuất nhập khẩu thuốc, nguyên liệu; quản lý giá thuốc và biện pháp thi hành Luật Dược.',
-      'Văn bản then chốt với nhà thuốc và cơ sở phân phối; được bổ sung bởi NĐ 155/2018/NĐ-CP.',
+      'Văn bản then chốt với nhà thuốc và cơ sở phân phối; trước đây được bổ sung bởi NĐ 155/2018/NĐ-CP.',
     ],
     pharmacyRelevant: true,
     tags: ['kinh-doanh', 'gia-thuoc', 'nha-thuoc'],
-    relatedSlugs: ['luat-duoc-105-2016', 'nghi-dinh-155-2018'],
+    relatedSlugs: ['nghi-dinh-163-2025', 'luat-duoc-105-2016'],
     sourceUrl: vbplSearch('54/2017/NĐ-CP'),
   },
   {
@@ -244,13 +267,14 @@ export const LEGAL_DOCS: LegalDoc[] = [
     type: 'nghi-dinh',
     categoryId: 'duoc-my-pham',
     issuedDate: '2018-11-12',
-    status: 'hieu-luc',
+    status: 'theo-doi',
+    note: 'Nghị định 54/2017/NĐ-CP mà văn bản này sửa đổi đã được thay bằng Nghị định 163/2025/NĐ-CP.',
     agency: 'Chính phủ',
     summary:
       'Sửa đổi, bổ sung một số quy định hướng dẫn thi hành Luật Dược (đi kèm NĐ 54/2017/NĐ-CP).',
     overview: [
       'Điều chỉnh, bổ sung một số điều kiện và thủ tục liên quan kinh doanh, quản lý thuốc.',
-      'Cần đọc cùng Nghị định 54/2017/NĐ-CP để nắm quy định hiện hành.',
+      'Đọc cùng Nghị định 54/2017/NĐ-CP khi tra cứu quy định trước ngày 01/7/2025.',
     ],
     pharmacyRelevant: true,
     tags: ['kinh-doanh', 'sua-doi'],
@@ -347,8 +371,9 @@ export const LEGAL_DOCS: LegalDoc[] = [
     shortTitle: 'TT 02/2018 — GPP',
     type: 'thong-tu',
     categoryId: 'duoc-my-pham',
-    issuedDate: '2018-02-08',
-    status: 'hieu-luc',
+    issuedDate: '2018-01-22',
+    effectiveDate: '2018-03-08',
+    status: 'sua-doi',
     agency: 'Bộ Y tế',
     summary:
       'Thực hành tốt cơ sở bán lẻ thuốc (GPP) — chuẩn vận hành then chốt cho nhà thuốc.',
@@ -359,8 +384,32 @@ export const LEGAL_DOCS: LegalDoc[] = [
     ],
     pharmacyRelevant: true,
     tags: ['gpp', 'nha-thuoc', 'ban-le'],
-    relatedSlugs: ['luat-duoc-105-2016', 'thong-tu-36-2018-gsp', 'thong-tu-04-2022'],
+    relatedSlugs: ['thong-tu-11-2025-gpp', 'luat-duoc-105-2016', 'thong-tu-04-2022'],
     sourceUrl: vbplSearch('02/2018/TT-BYT'),
+    note: 'Đã được Thông tư 11/2025/TT-BYT sửa đổi, trong đó có yêu cầu dùng phần mềm và liên thông dữ liệu.',
+  },
+  {
+    slug: 'thong-tu-11-2025-gpp',
+    number: '11/2025/TT-BYT',
+    title: 'Thông tư 11/2025/TT-BYT sửa đổi quy định về GPP, GDP và GSP',
+    shortTitle: 'TT 11/2025 — Sửa đổi GPP, GDP, GSP',
+    type: 'thong-tu',
+    categoryId: 'duoc-my-pham',
+    issuedDate: '2025-05-16',
+    effectiveDate: '2025-07-01',
+    status: 'hieu-luc',
+    agency: 'Bộ Y tế',
+    summary:
+      'Nhà thuốc, quầy thuốc phải quản lý mua bán bằng phần mềm và liên thông dữ liệu với hệ thống thông tin về dược từ 01/01/2026.',
+    overview: [
+      'Cơ sở bán lẻ phải có thiết bị kết nối internet, quản lý mua bán bằng phần mềm và truy xuất được nguồn gốc thuốc.',
+      'Việc liên thông, cập nhật đầy đủ dữ liệu với hệ thống thông tin về dược thực hiện từ ngày 01/01/2026.',
+      'Khi bán theo đơn thuốc điện tử, cơ sở phải cập nhật mã đơn vào hệ thống; không bán quá số lượng trong đơn, không bán đơn hết hạn.',
+    ],
+    pharmacyRelevant: true,
+    tags: ['gpp', 'nha-thuoc', 'lien-thong'],
+    relatedSlugs: ['thong-tu-02-2018-gpp', 'nghi-dinh-163-2025', 'luat-duoc-105-2016'],
+    sourceUrl: vbplSearch('11/2025/TT-BYT'),
   },
   {
     slug: 'thong-tu-03-2018-gdp',

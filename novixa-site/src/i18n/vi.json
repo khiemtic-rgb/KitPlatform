@@ -1,9 +1,9 @@
 ﻿{
   "meta": {
     "siteName": "Novixa",
-    "tagline": "Healthcare Platform",
+    "tagline": "Phần mềm quản lý nhà thuốc",
     "description": "Novixa giúp chủ nhà thuốc bán đúng lô, nhắc khách quay lại và không phải đứng quầy cả ngày. Dành cho nhà thuốc độc lập và chuỗi nhỏ.",
-    "keywords": "novixa, healthcare platform, phần mềm nhà thuốc, phòng khám, novixa connect, AI health check, POS dược, CRM nhà thuốc"
+    "keywords": "novixa, phần mềm quản lý nhà thuốc, phần mềm nhà thuốc, phần mềm bán thuốc, quản lý lô hạn dùng, liên thông dược quốc gia, mở nhà thuốc"
   },
   "nav": {
     "home": "Trang chủ",
@@ -25,7 +25,7 @@
     "login": "Đăng nhập",
     "demo": "Đăng ký demo",
     "assess": "Health Check",
-    "logoSubtitle": "Healthcare Platform",
+    "logoSubtitle": "Phần mềm nhà thuốc",
     "menuOpen": "Mở menu",
     "menuClose": "Đóng menu",
     "langEn": "English",

@@ -30,10 +30,11 @@ export const contactLanding = {
     email: 'Email',
     role: 'Bạn là ai?',
     rolePlaceholder: 'Chọn vai trò',
-    roleOptions: ['Chủ nhà thuốc', 'Quản lý chuỗi', 'Dược sĩ / nhân viên', 'Đối tác / khác'],
+    roleOptions: ['Chủ nhà thuốc', 'Sắp mở nhà thuốc', 'Quản lý chuỗi', 'Dược sĩ / nhân viên', 'Đối tác / khác'],
     scale: 'Quy mô nhà thuốc',
     scalePlaceholder: 'Chọn quy mô',
     scaleOptions: [
+      'Chưa mở cửa',
       'Nhà thuốc độc lập (1 cơ sở)',
       'Chuỗi nhỏ (2–10 cơ sở)',
       'Chuỗi lớn / Enterprise',

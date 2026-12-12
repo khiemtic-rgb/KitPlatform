@@ -14,7 +14,8 @@ const docsActive = path.startsWith(`${base}/tai-lieu`);
 const pharmacyActive = path.startsWith(`${base}/nha-thuoc`);
 const peopleActive = path.startsWith(`${base}/nguoi-dan`);
 const healthCheckActive = path.startsWith(`${base}/health-check`) || path.startsWith(`${base}/spa-health-check`);
-const moreActive = docsActive || peopleActive || healthCheckActive;
+const openingActive = path.startsWith(`${base}/mo-nha-thuoc`);
+const moreActive = openingActive || docsActive || peopleActive || healthCheckActive;
 const pricingActive = path.startsWith(`${base}/giai-phap-chi-phi`);
 const contactActive = path.startsWith(`${base}/lien-he`);
 ---
@@ -59,6 +60,7 @@ const contactActive = path.startsWith(`${base}/lien-he`);
           <span class="nav-chevron" aria-hidden="true">▾</span>
         </button>
         <div id="more-dropdown" class="nav-dropdown" role="menu" aria-label="Thêm" data-dropdown-panel>
+          <a href={`${base}/mo-nha-thuoc/`} role="menuitem" class:list={{ active: openingActive }}>Sắp mở nhà thuốc</a>
           <a href={`${base}/health-check/`} role="menuitem" class:list={{ active: healthCheckActive }}>{n.assess}</a>
           <a href={`${base}/nguoi-dan/`} role="menuitem" class:list={{ active: peopleActive }}>{n.forPeople}</a>
           <a
@@ -80,7 +82,7 @@ const contactActive = path.startsWith(`${base}/lien-he`);
     </nav>
 
     <div class="nav-actions">
-      <a href="https://app.novixa.vn" class="nav-login">{n.login}</a>
+      <a href={peopleActive ? 'https://app.novixa.vn' : 'https://admin.novixa.vn'} class="nav-login">{n.login}</a>
       <a href={`${base}/lien-he/`} class="nav-cta">{n.demo}</a>
     </div>
   </div>

@@ -1,0 +1,21 @@
+---
+/** Báo đã gửi form. Site tĩnh nên phải đọc ?sent=1 trên trình duyệt, không đọc được lúc build. */
+interface Props {
+  title: string;
+  message: string;
+}
+const { title, message } = Astro.props;
+---
+
+<div class="ct-alert" role="status" data-form-sent hidden>
+  <strong>{title}</strong>
+  <p>{message}</p>
+</div>
+
+<script>
+  if (new URLSearchParams(window.location.search).get('sent') === '1') {
+    document.querySelectorAll<HTMLElement>('[data-form-sent]').forEach((el) => {
+      el.hidden = false;
+    });
+  }
+</script>

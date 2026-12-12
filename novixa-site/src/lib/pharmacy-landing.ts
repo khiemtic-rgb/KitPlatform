@@ -2,59 +2,60 @@
 
 export const pharmacyLanding = {
   meta: {
-    title: 'Dành cho nhà thuốc',
+    title: 'Phần mềm quản lý nhà thuốc',
     description:
-      'Tăng doanh thu từ khách hàng hiện có với Novixa — CRM chủ động, nhắc thuốc, loyalty và báo cáo trên một nền tảng.',
+      'Bán đúng lô, biết hàng nào sắp hết hạn và khách nào sắp mua lại. Novixa dành cho nhà thuốc độc lập và chuỗi nhỏ, có phần liên thông Dược quốc gia.',
   },
 
   hero: {
-    eyebrow: 'Giải pháp cho nhà thuốc',
-    title: 'Tăng doanh thu từ khách hàng hiện có',
+    eyebrow: 'Phần mềm quản lý nhà thuốc',
+    title: 'Bán đúng lô, biết khách nào sắp mua lại',
     lead:
-      'Novixa giúp nhà thuốc chăm sóc khách hàng chủ động sau mỗi lần mua — tăng tỷ lệ quay lại và phát triển doanh thu bền vững.',
+      'Quầy, kho theo lô và khách hàng nằm trên một phần mềm. Chủ xem được doanh thu, hàng sắp hết hạn và việc cần làm trong ngày mà không phải đứng quầy.',
     primary: 'Đăng ký demo miễn phí',
     primaryHref: '/vi/lien-he/',
-    secondary: 'Xem video 2 phút',
-    secondaryHref: '#ph-video',
+    secondary: 'Xem màn hình thật',
+    secondaryHref: '#ph-man-hinh',
     trusts: ['Bán theo lô và hạn dùng', 'Dễ dùng, triển khai nhanh', 'Có người hỗ trợ khi triển khai'],
-    image: '/images/hero/dashboard-desktop.png',
-    imageAlt: 'Dashboard Novixa trên laptop và app nhắc thuốc trên điện thoại',
+    image: '/images/product/man-hinh-tong-quan.webp',
+    imageAlt: 'Màn hình Tổng quan của Novixa với dữ liệu mẫu: doanh thu, tồn thấp, hàng sắp hết hạn',
   },
 
-  compare: {
-    title: 'Bạn có thể tăng bao nhiêu doanh thu từ chính khách hàng hiện có?',
-    before: {
-      label: 'Hiện tại',
-      customers: '100 khách hàng',
-      returnLabel: '20 khách quay lại',
-      metric: '−40%',
-      metricDesc: 'Doanh thu bị bỏ lỡ',
-    },
-    after: {
-      label: 'Với Novixa',
-      customers: '100 khách hàng',
-      returnLabel: '45 khách quay lại',
-      metric: '+125%',
-      metricDesc: 'Doanh thu tăng thêm',
-    },
-    sideTitle: 'Novixa giúp bạn biến khách một lần thành khách hàng trung thành',
-    bullets: [
-      'Nhắc uống thuốc & nhắc mua lại đúng thời điểm',
-      'Theo dõi hành vi, phát hiện khách sắp hết thuốc',
-      'Chăm sóc chủ động thay vì chờ khách tự quay lại',
-      'Tăng tỷ lệ tái mua từ chính tệp khách hiện có',
+  work: {
+    title: 'Ba việc chủ nhà thuốc nắm được mỗi ngày',
+    items: [
+      {
+        title: 'Hàng nào phải bán trước',
+        desc: 'Mỗi lô có hạn dùng riêng. Phần mềm xuất lô gần hết hạn trước và báo hàng sắp hết hạn.',
+      },
+      {
+        title: 'Hàng nào sắp thiếu',
+        desc: 'Danh sách tồn thấp giúp lên đơn nhập mà không phải đi soát từng kệ.',
+      },
+      {
+        title: 'Khách nào nên gọi lại',
+        desc: 'Lịch sử mua cho biết ai sắp hết thuốc để nhà thuốc hỏi thăm đúng lúc.',
+      },
     ],
+    ruleTitle: 'Nhà thuốc phải dùng phần mềm và liên thông dữ liệu từ 01/01/2026',
+    ruleText:
+      'Thông tư 11/2025/TT-BYT yêu cầu cơ sở bán lẻ quản lý mua bán bằng phần mềm và cập nhật dữ liệu với hệ thống thông tin về dược. Novixa có phần liên thông, dùng tài khoản của chính nhà thuốc.',
+    ruleLink: 'Đọc quy định và việc cần làm',
+    ruleHref: '/vi/tin-tuc/nha-thuoc-phai-dung-phan-mem-va-lien-thong-tu-2026/',
+    openingText: 'Nhà thuốc của bạn chưa mở cửa?',
+    openingLink: 'Xem các bước chuẩn bị mở nhà thuốc',
+    openingHref: '/vi/mo-nha-thuoc/',
   },
 
   journey: {
-    title: 'Hành trình giữ khách và tăng doanh thu cùng Novixa',
+    title: 'Từ lần mua đầu đến lần mua lại',
     steps: [
       'Khách mua thuốc tại nhà thuốc',
       'Lưu thông tin & lịch sử mua hàng',
       'Nhắc uống thuốc, theo dõi sức khỏe',
       'Nhắc mua lại đúng thời điểm',
       'Khách đặt thuốc (online hoặc tại quầy)',
-      'Khách quay lại — Doanh thu tăng',
+      'Khách quay lại nhà thuốc',
     ],
   },
 
@@ -62,32 +63,32 @@ export const pharmacyLanding = {
     title: 'Novixa giúp nhà thuốc làm được nhiều hơn',
     items: [
       {
-        title: 'CRM chủ động',
-        desc: 'Danh sách khách cần chăm sóc, đúng người — đúng lúc.',
+        title: 'Khách cần chăm sóc',
+        desc: 'Danh sách khách nên gọi hoặc nhắn trong ngày.',
         tone: 'violet',
         preview: 'customers',
       },
       {
         title: 'Nhắc uống & nhắc mua',
-        desc: 'Thông báo tự động giúp khách tuân thủ liệu trình và tái mua.',
+        desc: 'Khách nhận nhắc uống thuốc và nhắc mua lại trên ứng dụng.',
         tone: 'blue',
         preview: 'notify',
       },
       {
-        title: 'Marketing & Loyalty',
-        desc: 'Tích điểm, đổi quà, giữ chân khách hàng trung thành.',
+        title: 'Tích điểm',
+        desc: 'Khách tích điểm và đổi quà ngay khi mua tại quầy.',
         tone: 'orange',
         preview: 'loyalty',
       },
       {
-        title: 'AI hỗ trợ bán hàng',
-        desc: 'Gợi ý sản phẩm phù hợp ngay tại quầy.',
+        title: 'Hỗ trợ tư vấn tại quầy',
+        desc: 'Nhắc câu cần hỏi khách trước khi giao thuốc cần sàng lọc.',
         tone: 'green',
         preview: 'ai',
       },
       {
-        title: 'Báo cáo thông minh',
-        desc: 'Doanh thu, tái mua và hiệu suất theo thời gian thực.',
+        title: 'Báo cáo trong ngày',
+        desc: 'Doanh thu, tồn kho và hàng sắp hết hạn.',
         tone: 'navy',
         preview: 'chart',
       },
@@ -98,36 +99,36 @@ export const pharmacyLanding = {
     title: 'Vì sao nhà thuốc chọn Novixa?',
     items: [
       {
-        title: 'Tập trung vào kết quả kinh doanh',
-        desc: 'Ưu tiên khách quay lại và doanh thu thực tế, không chỉ quản lý tồn kho.',
+        title: 'Làm đúng việc của nhà thuốc',
+        desc: 'Bán theo lô và hạn dùng, có danh sách khách cần chăm sóc lại.',
       },
       {
         title: 'Dễ dùng, triển khai nhanh',
-        desc: 'Giao diện thân thiện, có đội ngũ hỗ trợ đồng hành khi bắt đầu.',
+        desc: 'Có người hỗ trợ đưa dữ liệu vào và tập cho người đứng quầy.',
       },
       {
         title: 'Bảo mật & an toàn',
-        desc: 'Dữ liệu nhà thuốc và khách hàng được bảo vệ theo tiêu chuẩn cao.',
+        desc: 'Mỗi người một tài khoản, chỉ thấy phần việc được giao.',
       },
       {
-        title: 'Kết nối hệ sinh thái',
-        desc: 'Liên kết người dân – nhà thuốc – phòng khám trên một nền tảng.',
+        title: 'Liên thông Dược quốc gia',
+        desc: 'Dùng tài khoản liên thông của chính nhà thuốc. Bật hay tắt do chủ quyết định.',
       },
     ],
   },
 
   video: {
-    id: 'ph-video',
-    title: 'Trải nghiệm Novixa chỉ trong 2 phút',
-    lead: 'Xem cách Novixa giúp nhà thuốc giữ chân khách hàng và tăng tái mua — ngắn gọn, dễ hiểu.',
-    cta: 'Xem video demo',
+    id: 'ph-man-hinh',
+    title: 'Tồn kho theo từng sản phẩm, từng lô',
+    lead: 'Đây là màn hình thật của phần mềm, dùng dữ liệu mẫu. Trong buổi demo, bạn xem thao tác bán hàng, nhập lô và chăm sóc khách.',
+    cta: 'Đặt lịch demo',
     ctaHref: '/vi/lien-he/',
-    image: '/images/hero/dashboard-desktop.png',
-    imageAlt: 'Demo giao diện Novixa trên máy tính bảng và điện thoại',
+    image: '/images/product/man-hinh-ton-kho.webp',
+    imageAlt: 'Màn hình Tồn kho của Novixa với dữ liệu mẫu',
   },
 
   cta: {
-    title: 'Sẵn sàng tăng doanh thu từ khách hàng hiện có?',
+    title: 'Xem Novixa chạy với công việc ở quầy của bạn',
     trusts: ['Demo miễn phí', 'Không phí cài đặt', 'Hỗ trợ triển khai 1:1', 'Đồng hành lâu dài'],
     primary: 'Đăng ký demo miễn phí',
     primaryHref: '/vi/lien-he/',

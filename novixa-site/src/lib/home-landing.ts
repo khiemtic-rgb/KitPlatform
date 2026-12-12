@@ -102,7 +102,7 @@ export const homeLanding = {
   ecosystem: {
     eyebrow: 'Đang nhận triển khai',
     title: 'Nhà thuốc độc lập và chuỗi nhỏ',
-    lead: 'Hai quy mô Novixa đang làm cùng chủ nhà thuốc. Chi phí nói ở trang Giải pháp và chi phí.',
+    lead: 'Novixa đang làm cùng hai quy mô này và người chuẩn bị mở nhà thuốc. Chi phí nói ở trang Giải pháp và chi phí.',
     cta: 'Xem quy mô',
     cards: [
       {
@@ -116,6 +116,13 @@ export const homeLanding = {
         title: 'Chuỗi 2–10 cơ sở',
         desc: 'Nhiều cửa hàng trên một nền, phân quyền và so sánh từng cửa.',
         href: '/vi/giai-phap-chi-phi/',
+      },
+      {
+        tone: 'teal',
+        title: 'Sắp mở nhà thuốc',
+        desc: 'Các bước giấy tờ, chuẩn GPP và việc cần có trước ngày mở cửa.',
+        href: '/vi/mo-nha-thuoc/',
+        cta: 'Xem các bước',
       },
     ],
     stats: [

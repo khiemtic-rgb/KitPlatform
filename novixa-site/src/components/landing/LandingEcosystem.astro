@@ -50,7 +50,7 @@ const ecoStatIcons = [
             />
             <h3>{card.title}</h3>
             <p>{card.desc}</p>
-            <a href={card.href}>{h.ecosystem.cta} →</a>
+            <a href={card.href}>{'cta' in card ? card.cta : h.ecosystem.cta} →</a>
             <div class="hl-eco-card__art" aria-hidden="true" set:html={ecoArts[i]} />
           </li>
         ))

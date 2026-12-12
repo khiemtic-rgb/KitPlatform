@@ -47,7 +47,6 @@ const whyIcons = [
               <span aria-hidden="true">→</span>
             </a>
             <a class="ph-btn ph-btn--outline" href={p.hero.secondaryHref}>
-              <span aria-hidden="true">▶</span>
               {p.hero.secondary}
             </a>
           </div>
@@ -59,8 +58,8 @@ const whyIcons = [
           <img
             src={p.hero.image}
             alt={p.hero.imageAlt}
-            width="1400"
-            height="1000"
+            width="1440"
+            height="786"
             loading="eager"
             decoding="async"
           />
@@ -68,59 +67,29 @@ const whyIcons = [
       </div>
     </section>
 
-    <section class="section" aria-labelledby="ph-compare-title">
+    <section class="section" aria-labelledby="ph-work-title">
       <div class="container">
-        <h2 id="ph-compare-title" class="ph-compare__title">{p.compare.title}</h2>
-        <div class="ph-compare__grid">
-          <article class="ph-card-cmp ph-card-cmp--before">
-            <span class="ph-card-cmp__label">{p.compare.before.label}</span>
-            <div class="ph-card-cmp__people">
-              <div class="ph-card-cmp__avatars" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
-              <strong>{p.compare.before.customers}</strong>
-            </div>
-            <p class="ph-card-cmp__return">{p.compare.before.returnLabel}</p>
-            <div class="ph-card-cmp__chart" aria-hidden="true">
-              <svg viewBox="0 0 160 56" fill="none">
-                <path d="M8 14 C42 18, 72 26, 100 36 S138 50, 152 52" stroke="#e11d48" stroke-width="3" stroke-linecap="round"></path>
-                <circle cx="152" cy="52" r="4" fill="#e11d48"></circle>
-              </svg>
-            </div>
-            <p class="ph-card-cmp__metric">
-              <strong>{p.compare.before.metric}</strong>
-              <span>{p.compare.before.metricDesc}</span>
-            </p>
-          </article>
-
-          <article class="ph-card-cmp ph-card-cmp--after">
-            <span class="ph-card-cmp__label">{p.compare.after.label}</span>
-            <div class="ph-card-cmp__people">
-              <div class="ph-card-cmp__avatars" aria-hidden="true">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <strong>{p.compare.after.customers}</strong>
-            </div>
-            <p class="ph-card-cmp__return">{p.compare.after.returnLabel}</p>
-            <div class="ph-card-cmp__chart" aria-hidden="true">
-              <svg viewBox="0 0 160 56" fill="none">
-                <path d="M8 48 C42 44, 72 32, 100 20 S138 8, 152 6" stroke="#12a86e" stroke-width="3" stroke-linecap="round"></path>
-                <circle cx="152" cy="6" r="4" fill="#12a86e"></circle>
-              </svg>
-            </div>
-            <p class="ph-card-cmp__metric">
-              <strong>{p.compare.after.metric}</strong>
-              <span>{p.compare.after.metricDesc}</span>
-            </p>
-          </article>
-
-          <aside class="ph-compare__side">
-            <h3>{p.compare.sideTitle}</h3>
-            <ul>
-              {p.compare.bullets.map((b) => <li>{b}</li>)}
-            </ul>
-          </aside>
+        <header class="ph-head">
+          <h2 id="ph-work-title" class="ph-title">{p.work.title}</h2>
+        </header>
+        <ul class="ph-work__grid">
+          {
+            p.work.items.map((item) => (
+              <li>
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="ph-rule">
+          <h3>{p.work.ruleTitle}</h3>
+          <p>{p.work.ruleText}</p>
+          <a href={p.work.ruleHref}>{p.work.ruleLink}</a>
         </div>
+        <p class="ph-work__opening">
+          {p.work.openingText} <a href={p.work.openingHref}>{p.work.openingLink}</a>
+        </p>
       </div>
     </section>
 
@@ -195,9 +164,9 @@ const whyIcons = [
                   )}
                   {item.preview === 'ai' && (
                     <div class="ph-preview-ui">
-                      <div class="ph-preview-ui__row">Gợi ý cho bạn</div>
-                      <div class="ph-preview-ui__row">Vitamin C · phù hợp</div>
-                      <div class="ph-preview-ui__row">Men tiêu hóa</div>
+                      <div class="ph-preview-ui__row">Hỏi khách trước khi giao</div>
+                      <div class="ph-preview-ui__row">Đang dùng thuốc gì?</div>
+                      <div class="ph-preview-ui__row">Có dị ứng thuốc không?</div>
                     </div>
                   )}
                   {item.preview === 'chart' && (
@@ -256,14 +225,11 @@ const whyIcons = [
           <img
             src={p.video.image}
             alt={p.video.imageAlt}
-            width="1200"
-            height="900"
+            width="1440"
+            height="786"
             loading="lazy"
             decoding="async"
           />
-          <a class="ph-video__play" href={p.video.ctaHref} aria-label="Đăng ký để xem demo Novixa">
-            <span aria-hidden="true">▶</span>
-          </a>
         </div>
       </div>
     </section>

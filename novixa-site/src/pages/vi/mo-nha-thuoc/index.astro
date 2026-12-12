@@ -1,0 +1,183 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import FormSent from '../../../components/FormSent.astro';
+import { t } from '../../../i18n';
+import { openingLanding as p } from '../../../lib/opening-landing';
+import '../../../styles/global.css';
+import '../../../styles/opening-landing.css';
+
+const c = t('vi').contact;
+const path = '/vi/mo-nha-thuoc/';
+const nextUrl = `https://novixa.vn${path}?sent=1#dang-ky`;
+const zaloUrl = `https://zalo.me/${c.zaloPhone}`;
+---
+
+<BaseLayout title={p.meta.title} description={p.meta.description} canonicalPath={path}>
+  <Header slot="header" />
+
+  <div class="op-page">
+    <section class="op-hero">
+      <div class="container">
+        <h1>{p.hero.title}</h1>
+        <p>{p.hero.lead}</p>
+        <div class="op-actions">
+          <a class="op-btn op-btn--main" href="#dang-ky">{p.hero.primary}</a>
+          <a class="op-btn" href="#viec-can-lam">{p.hero.secondary}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="op-sec" aria-labelledby="op-types">
+      <div class="container">
+        <h2 id="op-types">{p.types.title}</h2>
+        <p class="op-lead">{p.types.lead}</p>
+        <div class="op-table">
+          <table>
+            <thead>
+              <tr>{p.types.head.map((h) => (h ? <th scope="col">{h}</th> : <td></td>))}</tr>
+            </thead>
+            <tbody>
+              {
+                p.types.rows.map(([name, a, b]) => (
+                  <tr>
+                    <th scope="row">{name}</th>
+                    <td data-label={p.types.head[1]}>{a}</td>
+                    <td data-label={p.types.head[2]}>{b}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+        <p class="op-note">{p.types.note}</p>
+      </div>
+    </section>
+
+    <section class="op-sec op-sec--soft" aria-labelledby="op-steps">
+      <div class="container">
+        <h2 id="op-steps">{p.steps.title}</h2>
+        <ol class="op-steps">
+          {
+            p.steps.items.map((s) => (
+              <li>
+                <h3>{s.title}</h3>
+                <p>{s.desc}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <section class="op-sec" id="viec-can-lam" aria-labelledby="op-check">
+      <div class="container">
+        <h2 id="op-check">{p.checklist.title}</h2>
+        <div class="op-cols">
+          {
+            p.checklist.groups.map((g) => (
+              <div>
+                <h3>{g.title}</h3>
+                <ul class="op-check">
+                  {g.items.map((i) => <li>{i}</li>)}
+                </ul>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="op-sec op-sec--soft" aria-labelledby="op-money">
+      <div class="container">
+        <h2 id="op-money">{p.money.title}</h2>
+        <p class="op-lead">{p.money.lead}</p>
+        <dl class="op-money">
+          {
+            p.money.items.map(([k, v]) => (
+              <div>
+                <dt>{k}</dt>
+                <dd>{v}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+    </section>
+
+    <section class="op-sec" aria-labelledby="op-help">
+      <div class="container">
+        <h2 id="op-help">{p.help.title}</h2>
+        <div class="op-help">
+          <div>
+            <h3>{p.help.does.title}</h3>
+            <ul class="op-check">{p.help.does.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+          <div>
+            <h3>{p.help.not.title}</h3>
+            <ul class="op-plain">{p.help.not.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="op-sec op-sec--soft" id="dang-ky" aria-labelledby="op-form">
+      <div class="container op-form-grid">
+        <div>
+          <h2 id="op-form">{p.form.title}</h2>
+          <p class="op-lead">{p.form.lead}</p>
+          <p>
+            Hoặc gọi <a href={`tel:${c.phoneTel}`}>{c.phoneDisplay}</a>, nhắn{' '}
+            <a href={zaloUrl} target="_blank" rel="noopener noreferrer">Zalo</a>.
+          </p>
+        </div>
+        <div class="op-form-card">
+          <FormSent title={c.successTitle} message={c.successMessage} />
+          <form method="POST" action={`https://formsubmit.co/${encodeURIComponent(c.emailAddress)}`}>
+            <input type="hidden" name="_subject" value="SẮP MỞ NHÀ THUỐC - đăng ký từ novixa.vn" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value={nextUrl} />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+            <label>
+              <span>Họ và tên</span>
+              <input name="name" type="text" required autocomplete="name" />
+            </label>
+            <label>
+              <span>Số điện thoại</span>
+              <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" />
+            </label>
+            <label>
+              <span>{p.form.place}</span>
+              <input name="province" type="text" autocomplete="address-level1" />
+            </label>
+            <label>
+              <span>{p.form.stage}</span>
+              <select name="stage">{p.form.stages.map((o) => <option>{o}</option>)}</select>
+            </label>
+            <label>
+              <span>{p.form.when}</span>
+              <select name="opening">{p.form.whens.map((o) => <option>{o}</option>)}</select>
+            </label>
+            <label class="op-consent">
+              <input type="checkbox" name="consent" value="yes" required />
+              <span>Tôi đồng ý để Novixa gọi tư vấn theo số đã cung cấp.</span>
+            </label>
+            <button class="op-btn op-btn--main" type="submit">{p.form.submit}</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="op-sec op-sources" aria-labelledby="op-src">
+      <div class="container">
+        <h2 id="op-src">{p.sources.title}</h2>
+        <ul>{p.sources.items.map((s) => <li><a href={s.href}>{s.label}</a></li>)}</ul>
+        <p class="op-note">{p.sources.note}</p>
+      </div>
+    </section>
+  </div>
+
+  <Footer slot="footer" />
+</BaseLayout>

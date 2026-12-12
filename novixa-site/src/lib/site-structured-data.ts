@@ -12,7 +12,11 @@ export function buildOrganizationStructuredData() {
       '@type': 'ImageObject',
       url: absoluteUrl(LOGO_PATH),
     },
-    sameAs: ['https://kittech.vn'],
+    sameAs: [
+      'https://kittech.vn',
+      'https://www.facebook.com/novixa.health',
+      'https://www.youtube.com/@novixavn',
+    ],
     contactPoint: [
       {
         '@type': 'ContactPoint',

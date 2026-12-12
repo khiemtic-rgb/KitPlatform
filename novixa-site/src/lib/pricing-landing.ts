@@ -16,8 +16,8 @@ export const pricingLanding = {
     primaryHref: '/vi/lien-he/',
     secondary: 'Nhận tư vấn báo giá',
     secondaryHref: '/vi/lien-he/',
-    image: '/images/hero/dashboard-desktop.png',
-    imageAlt: 'Dashboard Novixa trên máy tính và ứng dụng trên điện thoại',
+    image: '/images/product/man-hinh-tong-quan.webp',
+    imageAlt: 'Màn hình Tổng quan của Novixa với dữ liệu mẫu: doanh thu, tồn thấp, hàng sắp hết hạn',
   },
 
   tiers: {
