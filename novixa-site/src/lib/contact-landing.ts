@@ -44,7 +44,7 @@ export const contactLanding = {
     needsPlaceholder: 'Ví dụ: muốn demo POS + kho, hoặc tư vấn cho chuỗi…',
     consent: 'Tôi đồng ý để Novixa liên hệ tư vấn qua số điện thoại / email đã cung cấp.',
     submit: 'Gửi thông tin',
-    note: 'Thông tin được gửi tới care@novixa.vn. Ghi “FOUNDING” trong nhu cầu nếu bạn quan tâm Early Access.',
+    note: 'Thông tin được gửi tới care@novixa.vn. Novixa gọi lại trong giờ làm việc.',
   },
 
   info: {
@@ -95,9 +95,9 @@ export const contactLanding = {
       },
       {
         q: 'Chi phí sử dụng Novixa tính như thế nào?',
-        a: 'Chi phí theo quy mô và phạm vi dùng (một cửa hay chuỗi). Báo giá chi tiết sau buổi demo.',
+        a: 'Gói Vận hành 299.000đ, gói Phát triển 598.000đ mỗi cơ sở mỗi tháng. Dùng thử 30 ngày không thu phí, không bắt buộc ký 6 tháng.',
         linkHref: '/vi/giai-phap-chi-phi/',
-        linkLabel: 'Xem Giải pháp & chi phí',
+        linkLabel: 'Xem bảng giá',
       },
     ],
   },

@@ -76,7 +76,7 @@ export const openingLanding = {
       ['Hàng đầu kỳ', 'Nhập ít mặt hàng trước, rồi bổ sung theo hàng khách hỏi'],
       ['Giấy tờ', 'Phí thẩm định, tập huấn, hiệu chuẩn thiết bị'],
       ['Nhân sự', 'Lương dược sĩ và nhân viên từ trước ngày mở'],
-      ['Phần mềm và máy', 'Máy tính, máy quét mã, máy in hóa đơn, phí phần mềm'],
+      ['Phần mềm và máy', 'Máy tính, máy quét mã, máy in hóa đơn. Phần mềm Novixa 299.000đ mỗi tháng'],
       ['Dự phòng', 'Tiền vận hành cho những tháng khách chưa đều'],
     ],
   },
@@ -98,7 +98,7 @@ export const openingLanding = {
   },
   form: {
     title: 'Cho chúng tôi biết ngày dự định mở',
-    lead: 'Chúng tôi gọi lại trong giờ làm việc, hỏi bạn đang ở bước nào và cho xem phần mềm.',
+    lead: 'Chúng tôi gọi lại trong giờ làm việc, hỏi bạn đang ở bước nào và cho xem phần mềm. Dùng thử 30 ngày không thu phí, sau đó từ 299.000đ mỗi tháng, không bắt buộc ký 6 tháng.',
     stage: 'Bạn đang ở bước nào?',
     stages: ['Mới tìm hiểu', 'Đang tìm mặt bằng', 'Đang sửa chữa, lắp đặt', 'Đang làm hồ sơ', 'Sắp khai trương'],
     when: 'Dự định mở',

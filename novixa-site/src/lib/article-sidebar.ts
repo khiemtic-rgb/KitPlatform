@@ -33,7 +33,7 @@ export const articleSidebar = {
     items: [
       {
         title: 'Giải pháp & chi phí',
-        desc: 'Gói theo quy mô nhà thuốc — nhận tư vấn báo giá.',
+        desc: 'Từ 299.000đ mỗi cơ sở mỗi tháng, dùng thử 30 ngày.',
         href: '/vi/giai-phap-chi-phi/',
       },
       {

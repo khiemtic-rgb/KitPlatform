@@ -1,4 +1,4 @@
-/** Trang chủ: một việc cho chủ nhà thuốc. Giá chỉ nói ở trang chi phí. */
+/** Trang chủ: một việc cho chủ nhà thuốc. Giá chi tiết ở trang chi phí. */
 
 export const homeLanding = {
   hero: {
@@ -102,7 +102,7 @@ export const homeLanding = {
   ecosystem: {
     eyebrow: 'Đang nhận triển khai',
     title: 'Nhà thuốc độc lập và chuỗi nhỏ',
-    lead: 'Novixa đang làm cùng hai quy mô này và người chuẩn bị mở nhà thuốc. Chi phí nói ở trang Giải pháp và chi phí.',
+    lead: 'Novixa đang làm cùng hai quy mô này và người chuẩn bị mở nhà thuốc. Giá từ 299.000đ mỗi cơ sở mỗi tháng, dùng thử 30 ngày.',
     cta: 'Xem quy mô',
     cards: [
       {
@@ -139,10 +139,10 @@ export const homeLanding = {
 
   cta: {
     title: 'Đăng ký demo cho nhà thuốc của bạn',
-    subtitle: 'Buổi demo xem quầy, kho lô và khách. Chi phí báo sau khi rõ quy mô.',
+    subtitle: 'Buổi demo xem quầy, kho lô và khách. Dùng thử 30 ngày, sau đó từ 299.000đ mỗi tháng.',
     primary: 'Đăng ký demo',
     primaryHref: '/vi/lien-he/',
-    secondary: 'Xem chi phí',
+    secondary: 'Xem bảng giá',
     secondaryHref: '/vi/giai-phap-chi-phi/',
     trusts: [
       {

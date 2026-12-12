@@ -628,3 +628,24 @@
     grid-template-columns: 1fr;
   }
 }
+
+.pr-tier__price {
+  margin: 0.35rem 0 0.6rem;
+  line-height: 1.2;
+}
+
+.pr-tier__price strong {
+  font-size: 1.9rem;
+  white-space: nowrap;
+}
+
+.pr-tier__price span {
+  margin-left: 0.35rem;
+  font-size: 0.95rem;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+
+.pr-tier__list {
+  align-content: start;
+}

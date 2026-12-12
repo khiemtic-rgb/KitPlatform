@@ -123,6 +123,10 @@ const techIcons = [
               <article class={`pr-tier pr-tier--${tier.tone}`}>
                 <div class="pr-tier__icon" aria-hidden="true" set:html={tierIcons[i]} />
                 <h3>{tier.name}</h3>
+                <p class="pr-tier__price">
+                  <strong>{tier.price}</strong>
+                  {tier.unit && <span>{tier.unit}</span>}
+                </p>
                 <p class="pr-tier__scale">{tier.scale}</p>
                 <p class="pr-tier__desc">{tier.desc}</p>
                 <ul class="pr-tier__list">
@@ -132,10 +136,7 @@ const techIcons = [
                 </ul>
                 <div class="pr-tier__actions">
                   <a class="pr-btn pr-btn--tier" href={p.tiers.ctaHref}>
-                    {p.tiers.cta}
-                  </a>
-                  <a class="pr-tier__quote" href={p.tiers.quoteHref}>
-                    {p.tiers.quoteLabel}
+                    {tier.cta}
                   </a>
                 </div>
               </article>
@@ -143,6 +144,7 @@ const techIcons = [
           }
         </div>
         <p class="pr-tier__note">{p.tiers.note}</p>
+        <p class="pr-tier__note">{p.tiers.limit}</p>
       </div>
     </section>
 
